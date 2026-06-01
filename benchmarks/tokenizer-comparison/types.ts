@@ -2,7 +2,7 @@
 
 export type TokenizerName
   = | 'gpt-o200k'
-    | 'claude-cl100k'
+    | 'claude-api'
     | 'llama-3.1'
     | 'mistral-7b'
     | 'qwen-2.5'

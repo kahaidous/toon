@@ -5,13 +5,13 @@ import { TOKEN_EFFICIENCY_DATASETS } from '../src/datasets.ts'
 import { formatters } from '../src/formatters.ts'
 import { ensureDir } from '../src/utils.ts'
 import { runBootstrap } from './bootstrap.ts'
-import { claudeTokenizer } from './tokenizers/claude.ts'
+import { claudeApiTokenizer } from './tokenizers/claude-api.ts'
 import { gptTokenizer } from './tokenizers/gpt.ts'
-import { createHFTokenizer } from './tokenizers/hf-bridge.ts'
+import { createHFTokenizer, daemon } from './tokenizers/hf-bridge.ts'
 
 const TOKENIZERS: TokenizerAdapter[] = [
   gptTokenizer,
-  claudeTokenizer,
+  claudeApiTokenizer,
   createHFTokenizer('meta-llama/Llama-3.1-8B', 'llama-3.1'),
   createHFTokenizer('mistralai/Mistral-7B-v0.1', 'mistral-7b'),
   createHFTokenizer('Qwen/Qwen2.5-7B', 'qwen-2.5'),
@@ -22,62 +22,70 @@ const TOKENIZERS: TokenizerAdapter[] = [
 const FORMATS: FormatName[] = ['json-pretty', 'json-compact', 'toon', 'yaml', 'xml']
 
 async function runBenchmark(): Promise<void> {
-  console.warn('Starting multi-tokenizer benchmark...\n')
+  console.log('Starting HF daemon...')
+  await daemon.start()
+  console.log('HF daemon ready.\n')
 
-  const allResults: DatasetComparisonResult[] = []
+  try {
+    console.log('Starting multi-tokenizer benchmark...\n')
+    const allResults: DatasetComparisonResult[] = []
 
-  // Phase 1: main benchmark
-  console.warn('=== Phase 1: Main Benchmark ===\n')
-  for (const dataset of TOKEN_EFFICIENCY_DATASETS) {
-    console.warn(`Processing dataset: ${dataset.name}`)
-    const results: TokenizerFormatResult[] = []
+    // Phase 1: main benchmark
+    console.log('=== Phase 1: Main Benchmark ===\n')
+    for (const dataset of TOKEN_EFFICIENCY_DATASETS) {
+      console.log(`Processing dataset: ${dataset.name}`)
+      const results: TokenizerFormatResult[] = []
 
-    for (const format of FORMATS) {
-      const formatter = formatters[format]
-      if (!formatter)
-        continue
+      for (const format of FORMATS) {
+        const formatter = formatters[format]
+        if (!formatter)
+          continue
 
-      const text = formatter(dataset.data)
+        const text = formatter(dataset.data)
 
-      for (const tokenizer of TOKENIZERS) {
-        const tokenCount = await tokenizer.count(text)
-        results.push({
-          tokenizer: tokenizer.name,
-          format,
-          dataset: dataset.name,
-          tokenCount,
-        })
-        console.warn(`  [${tokenizer.name}] ${format}: ${tokenCount} tokens`)
+        for (const tokenizer of TOKENIZERS) {
+          const tokenCount = await tokenizer.count(text)
+          results.push({
+            tokenizer: tokenizer.name,
+            format,
+            dataset: dataset.name,
+            tokenCount,
+          })
+          console.log(`  [${tokenizer.name}] ${format}: ${tokenCount} tokens`)
+        }
       }
+
+      allResults.push({ dataset: dataset.name, results })
     }
 
-    allResults.push({ dataset: dataset.name, results })
-  }
-
-  // Phase 2: bootstrap
-  console.warn('\n=== Phase 2: Bootstrap Analysis ===\n')
-  const bootstrapResults = await runBootstrap(
-    TOKEN_EFFICIENCY_DATASETS.map(d => ({ name: d.name, data: d.data })),
-    FORMATS,
-    TOKENIZERS,
-  )
-
-  // Merge bootstrap results into allResults
-  for (const datasetResult of allResults) {
-    datasetResult.bootstrap = bootstrapResults.filter(
-      b => b.dataset === datasetResult.dataset,
+    // Phase 2: bootstrap
+    console.log('\n=== Phase 2: Bootstrap Analysis ===\n')
+    const bootstrapResults = await runBootstrap(
+      TOKEN_EFFICIENCY_DATASETS.map(d => ({ name: d.name, data: d.data })),
+      FORMATS,
+      TOKENIZERS,
     )
+
+    for (const datasetResult of allResults) {
+      datasetResult.bootstrap = bootstrapResults.filter(
+        b => b.dataset === datasetResult.dataset,
+      )
+    }
+
+    // Save results
+    const outputDir = join(import.meta.dirname, '..', 'results', 'tokenizer-comparison')
+    await ensureDir(outputDir)
+
+    const outputPath = join(outputDir, 'results.json')
+    await fsp.writeFile(outputPath, JSON.stringify(allResults, null, 2))
+    console.log(`\nResults saved to ${outputPath}`)
+
+    await generateMarkdownReport(allResults, bootstrapResults, outputDir)
   }
-
-  // Save results
-  const outputDir = join(import.meta.dirname, '..', 'results', 'tokenizer-comparison')
-  await ensureDir(outputDir)
-
-  const outputPath = join(outputDir, 'results.json')
-  await fsp.writeFile(outputPath, JSON.stringify(allResults, null, 2))
-  console.warn(`\nResults saved to ${outputPath}`)
-
-  await generateMarkdownReport(allResults, bootstrapResults, outputDir)
+  finally {
+    console.log('\nStopping HF daemon...')
+    daemon.stop()
+  }
 }
 
 async function generateMarkdownReport(
@@ -90,8 +98,8 @@ async function generateMarkdownReport(
     '',
     '## Summary',
     '',
-    '| Dataset | Format | GPT (o200k) | Claude (cl100k) | LLaMA 3.1 | Mistral 7B | Qwen 2.5 | Gemma 2 | Phi-3 |',
-    '|---------|--------|-------------|-----------------|-----------|------------|----------|---------|-------|',
+    '| Dataset | Format | GPT (o200k) | Claude (API) | LLaMA 3.1 | Mistral 7B | Qwen 2.5 | Gemma 2 | Phi-3 |',
+    '|---------|--------|-------------|--------------|-----------|------------|----------|---------|-------|',
   ]
 
   for (const datasetResult of results) {
@@ -100,12 +108,11 @@ async function generateMarkdownReport(
         datasetResult.results.find(r => r.tokenizer === name && r.format === format)?.tokenCount ?? 'N/A'
 
       lines.push(
-        `| ${datasetResult.dataset} | ${format} | ${get('gpt-o200k')} | ${get('claude-cl100k')} | ${get('llama-3.1')} | ${get('mistral-7b')} | ${get('qwen-2.5')} | ${get('gemma-2')} | ${get('phi-3')} |`,
+        `| ${datasetResult.dataset} | ${format} | ${get('gpt-o200k')} | ${get('claude-api')} | ${get('llama-3.1')} | ${get('mistral-7b')} | ${get('qwen-2.5')} | ${get('gemma-2')} | ${get('phi-3')} |`,
       )
     }
   }
 
-  // Bootstrap section
   lines.push('', '## Bootstrap Analysis (N=30, sample=50%, mean ± std)', '')
   lines.push('| Dataset | Format | Tokenizer | Mean | Std | 95% CI |')
   lines.push('|---------|--------|-----------|------|-----|--------|')
@@ -124,7 +131,7 @@ async function generateMarkdownReport(
 
   const reportPath = join(outputDir, 'report.md')
   await fsp.writeFile(reportPath, lines.join('\n'))
-  console.warn(`Report saved to ${reportPath}`)
+  console.log(`Report saved to ${reportPath}`)
 }
 
 runBenchmark().catch(console.error)
