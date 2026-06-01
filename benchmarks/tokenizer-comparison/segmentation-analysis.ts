@@ -1,10 +1,13 @@
 import * as fsp from 'node:fs/promises'
 import { join } from 'node:path'
+import Anthropic from '@anthropic-ai/sdk'
+import { encode as gptEncode } from 'gpt-tokenizer'
 import { get_encoding } from 'tiktoken'
 import { formatters } from '../src/formatters.ts'
 import { ensureDir } from '../src/utils.ts'
 
-// Sample datasets representing different structure types
+const anthropic = new Anthropic({ apiKey: process.env.ANTHROPIC_API_KEY })
+
 const SAMPLES = {
   'uniform-tabular': {
     employees: [
@@ -18,10 +21,7 @@ const SAMPLES = {
       database: {
         host: 'db.example.com',
         port: 5432,
-        pool: {
-          min: 2,
-          max: 10,
-        },
+        pool: { min: 2, max: 10 },
       },
       auth: {
         provider: 'oauth2',
@@ -40,7 +40,6 @@ const SAMPLES = {
 
 const FORMATS = ['json-pretty', 'json-compact', 'toon', 'yaml'] as const
 
-// GPT tokenizer segmentation
 function segmentGPT(text: string): string[] {
   const encoder = get_encoding('o200k_base')
   const tokens = encoder.encode(text)
@@ -50,23 +49,20 @@ function segmentGPT(text: string): string[] {
   })
 }
 
-// Claude tokenizer segmentation
-function segmentClaude(text: string): string[] {
-  const encoder = get_encoding('cl100k_base')
-  const tokens = encoder.encode(text)
-  return Array.from(tokens).map((t) => {
-    const decoded = new TextDecoder().decode(encoder.decode(new Uint32Array([t])))
-    return decoded
+async function countClaudeTokens(text: string): Promise<number> {
+  const response = await anthropic.messages.countTokens({
+    model: 'claude-opus-4-5',
+    messages: [{ role: 'user', content: text }],
   })
+  return response.input_tokens
 }
 
-// Format tokens for display
 function formatTokens(tokens: string[]): string {
   return tokens.map(t => `[${t.replace(/\n/g, '\\n')}]`).join(' ')
 }
 
 async function runSegmentationAnalysis(): Promise<void> {
-  console.warn('Running segmentation analysis...\n')
+  console.log('Running segmentation analysis...\n')
 
   const outputDir = join(import.meta.dirname, '..', 'results', 'tokenizer-comparison')
   await ensureDir(outputDir)
@@ -89,7 +85,7 @@ async function runSegmentationAnalysis(): Promise<void> {
 
       const text = formatter(sampleData)
       const gptTokens = segmentGPT(text)
-      const claudeTokens = segmentClaude(text)
+      const claudeCount = await countClaudeTokens(text)
 
       lines.push(`### ${format} (${text.split('\n').length} lines)`, '')
       lines.push('**Raw text:**')
@@ -102,13 +98,10 @@ async function runSegmentationAnalysis(): Promise<void> {
       lines.push(formatTokens(gptTokens))
       lines.push('```')
       lines.push('')
-      lines.push(`**Claude (cl100k) - ${claudeTokens.length} tokens:**`)
-      lines.push('```')
-      lines.push(formatTokens(claudeTokens))
-      lines.push('```')
+      lines.push(`**Claude (API) - ${claudeCount} tokens**`)
       lines.push('')
 
-      console.warn(`[${sampleName}] ${format}: GPT=${gptTokens.length} Claude=${claudeTokens.length}`)
+      console.log(`[${sampleName}] ${format}: GPT=${gptTokens.length} Claude=${claudeCount}`)
     }
 
     lines.push('---', '')
@@ -116,7 +109,7 @@ async function runSegmentationAnalysis(): Promise<void> {
 
   const outputPath = join(outputDir, 'segmentation-analysis.md')
   await fsp.writeFile(outputPath, lines.join('\n'))
-  console.warn(`\nSegmentation analysis saved to ${outputPath}`)
+  console.log(`\nSegmentation analysis saved to ${outputPath}`)
 }
 
 runSegmentationAnalysis().catch(console.error)
