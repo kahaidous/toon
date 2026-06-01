@@ -1,0 +1,4754 @@
+[
+  {
+    "dataset": "tabular",
+    "results": [
+      {
+        "tokenizer": "gpt-o200k",
+        "format": "json-pretty",
+        "dataset": "tabular",
+        "tokenCount": 127050
+      },
+      {
+        "tokenizer": "claude-api",
+        "format": "json-pretty",
+        "dataset": "tabular",
+        "tokenCount": 157061
+      },
+      {
+        "tokenizer": "llama-3.1",
+        "format": "json-pretty",
+        "dataset": "tabular",
+        "tokenCount": 127694
+      },
+      {
+        "tokenizer": "mistral-7b",
+        "format": "json-pretty",
+        "dataset": "tabular",
+        "tokenCount": 177201
+      },
+      {
+        "tokenizer": "qwen-2.5",
+        "format": "json-pretty",
+        "dataset": "tabular",
+        "tokenCount": 141084
+      },
+      {
+        "tokenizer": "gemma-2",
+        "format": "json-pretty",
+        "dataset": "tabular",
+        "tokenCount": 158921
+      },
+      {
+        "tokenizer": "phi-3",
+        "format": "json-pretty",
+        "dataset": "tabular",
+        "tokenCount": 177416
+      },
+      {
+        "tokenizer": "gpt-o200k",
+        "format": "json-compact",
+        "dataset": "tabular",
+        "tokenCount": 79046
+      },
+      {
+        "tokenizer": "claude-api",
+        "format": "json-compact",
+        "dataset": "tabular",
+        "tokenCount": 95096
+      },
+      {
+        "tokenizer": "llama-3.1",
+        "format": "json-compact",
+        "dataset": "tabular",
+        "tokenCount": 79689
+      },
+      {
+        "tokenizer": "mistral-7b",
+        "format": "json-compact",
+        "dataset": "tabular",
+        "tokenCount": 115236
+      },
+      {
+        "tokenizer": "qwen-2.5",
+        "format": "json-compact",
+        "dataset": "tabular",
+        "tokenCount": 93079
+      },
+      {
+        "tokenizer": "gemma-2",
+        "format": "json-compact",
+        "dataset": "tabular",
+        "tokenCount": 96955
+      },
+      {
+        "tokenizer": "phi-3",
+        "format": "json-compact",
+        "dataset": "tabular",
+        "tokenCount": 115451
+      },
+      {
+        "tokenizer": "gpt-o200k",
+        "format": "toon",
+        "dataset": "tabular",
+        "tokenCount": 49966
+      },
+      {
+        "tokenizer": "claude-api",
+        "format": "toon",
+        "dataset": "tabular",
+        "tokenCount": 59073
+      },
+      {
+        "tokenizer": "llama-3.1",
+        "format": "toon",
+        "dataset": "tabular",
+        "tokenCount": 50392
+      },
+      {
+        "tokenizer": "mistral-7b",
+        "format": "toon",
+        "dataset": "tabular",
+        "tokenCount": 75214
+      },
+      {
+        "tokenizer": "qwen-2.5",
+        "format": "toon",
+        "dataset": "tabular",
+        "tokenCount": 63780
+      },
+      {
+        "tokenizer": "gemma-2",
+        "format": "toon",
+        "dataset": "tabular",
+        "tokenCount": 66931
+      },
+      {
+        "tokenizer": "phi-3",
+        "format": "toon",
+        "dataset": "tabular",
+        "tokenCount": 75429
+      },
+      {
+        "tokenizer": "gpt-o200k",
+        "format": "yaml",
+        "dataset": "tabular",
+        "tokenCount": 100033
+      },
+      {
+        "tokenizer": "claude-api",
+        "format": "yaml",
+        "dataset": "tabular",
+        "tokenCount": 115093
+      },
+      {
+        "tokenizer": "llama-3.1",
+        "format": "yaml",
+        "dataset": "tabular",
+        "tokenCount": 100708
+      },
+      {
+        "tokenizer": "mistral-7b",
+        "format": "yaml",
+        "dataset": "tabular",
+        "tokenCount": 124834
+      },
+      {
+        "tokenizer": "qwen-2.5",
+        "format": "yaml",
+        "dataset": "tabular",
+        "tokenCount": 114100
+      },
+      {
+        "tokenizer": "gemma-2",
+        "format": "yaml",
+        "dataset": "tabular",
+        "tokenCount": 116673
+      },
+      {
+        "tokenizer": "phi-3",
+        "format": "yaml",
+        "dataset": "tabular",
+        "tokenCount": 130163
+      },
+      {
+        "tokenizer": "gpt-o200k",
+        "format": "xml",
+        "dataset": "tabular",
+        "tokenCount": 146596
+      },
+      {
+        "tokenizer": "claude-api",
+        "format": "xml",
+        "dataset": "tabular",
+        "tokenCount": 187120
+      },
+      {
+        "tokenizer": "llama-3.1",
+        "format": "xml",
+        "dataset": "tabular",
+        "tokenCount": 146619
+      },
+      {
+        "tokenizer": "mistral-7b",
+        "format": "xml",
+        "dataset": "tabular",
+        "tokenCount": 219235
+      },
+      {
+        "tokenizer": "qwen-2.5",
+        "format": "xml",
+        "dataset": "tabular",
+        "tokenCount": 160004
+      },
+      {
+        "tokenizer": "gemma-2",
+        "format": "xml",
+        "dataset": "tabular",
+        "tokenCount": 182957
+      },
+      {
+        "tokenizer": "phi-3",
+        "format": "xml",
+        "dataset": "tabular",
+        "tokenCount": 219474
+      }
+    ],
+    "bootstrap": [
+      {
+        "tokenizer": "gpt-o200k",
+        "format": "json-pretty",
+        "dataset": "tabular",
+        "mean": 63531,
+        "std": 77,
+        "ci95Low": 63503,
+        "ci95High": 63558,
+        "runs": 30
+      },
+      {
+        "tokenizer": "claude-api",
+        "format": "json-pretty",
+        "dataset": "tabular",
+        "mean": 78560,
+        "std": 68,
+        "ci95Low": 78536,
+        "ci95High": 78584,
+        "runs": 30
+      },
+      {
+        "tokenizer": "llama-3.1",
+        "format": "json-pretty",
+        "dataset": "tabular",
+        "mean": 63879,
+        "std": 65,
+        "ci95Low": 63856,
+        "ci95High": 63902,
+        "runs": 30
+      },
+      {
+        "tokenizer": "mistral-7b",
+        "format": "json-pretty",
+        "dataset": "tabular",
+        "mean": 88589,
+        "std": 82,
+        "ci95Low": 88560,
+        "ci95High": 88618,
+        "runs": 30
+      },
+      {
+        "tokenizer": "qwen-2.5",
+        "format": "json-pretty",
+        "dataset": "tabular",
+        "mean": 70565,
+        "std": 69,
+        "ci95Low": 70540,
+        "ci95High": 70590,
+        "runs": 30
+      },
+      {
+        "tokenizer": "gemma-2",
+        "format": "json-pretty",
+        "dataset": "tabular",
+        "mean": 79461,
+        "std": 63,
+        "ci95Low": 79438,
+        "ci95High": 79484,
+        "runs": 30
+      },
+      {
+        "tokenizer": "phi-3",
+        "format": "json-pretty",
+        "dataset": "tabular",
+        "mean": 88717,
+        "std": 72,
+        "ci95Low": 88691,
+        "ci95High": 88743,
+        "runs": 30
+      },
+      {
+        "tokenizer": "gpt-o200k",
+        "format": "json-compact",
+        "dataset": "tabular",
+        "mean": 39514,
+        "std": 57,
+        "ci95Low": 39493,
+        "ci95High": 39534,
+        "runs": 30
+      },
+      {
+        "tokenizer": "claude-api",
+        "format": "json-compact",
+        "dataset": "tabular",
+        "mean": 47525,
+        "std": 73,
+        "ci95Low": 47498,
+        "ci95High": 47551,
+        "runs": 30
+      },
+      {
+        "tokenizer": "llama-3.1",
+        "format": "json-compact",
+        "dataset": "tabular",
+        "mean": 39849,
+        "std": 56,
+        "ci95Low": 39829,
+        "ci95High": 39869,
+        "runs": 30
+      },
+      {
+        "tokenizer": "mistral-7b",
+        "format": "json-compact",
+        "dataset": "tabular",
+        "mean": 57611,
+        "std": 105,
+        "ci95Low": 57574,
+        "ci95High": 57649,
+        "runs": 30
+      },
+      {
+        "tokenizer": "qwen-2.5",
+        "format": "json-compact",
+        "dataset": "tabular",
+        "mean": 46544,
+        "std": 59,
+        "ci95Low": 46523,
+        "ci95High": 46565,
+        "runs": 30
+      },
+      {
+        "tokenizer": "gemma-2",
+        "format": "json-compact",
+        "dataset": "tabular",
+        "mean": 48463,
+        "std": 67,
+        "ci95Low": 48439,
+        "ci95High": 48486,
+        "runs": 30
+      },
+      {
+        "tokenizer": "phi-3",
+        "format": "json-compact",
+        "dataset": "tabular",
+        "mean": 57725,
+        "std": 74,
+        "ci95Low": 57699,
+        "ci95High": 57752,
+        "runs": 30
+      },
+      {
+        "tokenizer": "gpt-o200k",
+        "format": "toon",
+        "dataset": "tabular",
+        "mean": 24997,
+        "std": 75,
+        "ci95Low": 24970,
+        "ci95High": 25024,
+        "runs": 30
+      },
+      {
+        "tokenizer": "claude-api",
+        "format": "toon",
+        "dataset": "tabular",
+        "mean": 29540,
+        "std": 80,
+        "ci95Low": 29511,
+        "ci95High": 29568,
+        "runs": 30
+      },
+      {
+        "tokenizer": "llama-3.1",
+        "format": "toon",
+        "dataset": "tabular",
+        "mean": 25212,
+        "std": 56,
+        "ci95Low": 25192,
+        "ci95High": 25232,
+        "runs": 30
+      },
+      {
+        "tokenizer": "mistral-7b",
+        "format": "toon",
+        "dataset": "tabular",
+        "mean": 37616,
+        "std": 74,
+        "ci95Low": 37590,
+        "ci95High": 37642,
+        "runs": 30
+      },
+      {
+        "tokenizer": "qwen-2.5",
+        "format": "toon",
+        "dataset": "tabular",
+        "mean": 31899,
+        "std": 64,
+        "ci95Low": 31876,
+        "ci95High": 31922,
+        "runs": 30
+      },
+      {
+        "tokenizer": "gemma-2",
+        "format": "toon",
+        "dataset": "tabular",
+        "mean": 33491,
+        "std": 64,
+        "ci95Low": 33468,
+        "ci95High": 33513,
+        "runs": 30
+      },
+      {
+        "tokenizer": "phi-3",
+        "format": "toon",
+        "dataset": "tabular",
+        "mean": 37702,
+        "std": 85,
+        "ci95Low": 37672,
+        "ci95High": 37733,
+        "runs": 30
+      },
+      {
+        "tokenizer": "gpt-o200k",
+        "format": "yaml",
+        "dataset": "tabular",
+        "mean": 41610,
+        "std": 414,
+        "ci95Low": 41462,
+        "ci95High": 41758,
+        "runs": 30
+      },
+      {
+        "tokenizer": "claude-api",
+        "format": "yaml",
+        "dataset": "tabular",
+        "mean": 47421,
+        "std": 487,
+        "ci95Low": 47247,
+        "ci95High": 47596,
+        "runs": 30
+      },
+      {
+        "tokenizer": "llama-3.1",
+        "format": "yaml",
+        "dataset": "tabular",
+        "mean": 41717,
+        "std": 455,
+        "ci95Low": 41554,
+        "ci95High": 41880,
+        "runs": 30
+      },
+      {
+        "tokenizer": "mistral-7b",
+        "format": "yaml",
+        "dataset": "tabular",
+        "mean": 51820,
+        "std": 568,
+        "ci95Low": 51617,
+        "ci95High": 52023,
+        "runs": 30
+      },
+      {
+        "tokenizer": "qwen-2.5",
+        "format": "yaml",
+        "dataset": "tabular",
+        "mean": 47635,
+        "std": 420,
+        "ci95Low": 47484,
+        "ci95High": 47785,
+        "runs": 30
+      },
+      {
+        "tokenizer": "gemma-2",
+        "format": "yaml",
+        "dataset": "tabular",
+        "mean": 48696,
+        "std": 555,
+        "ci95Low": 48497,
+        "ci95High": 48894,
+        "runs": 30
+      },
+      {
+        "tokenizer": "phi-3",
+        "format": "yaml",
+        "dataset": "tabular",
+        "mean": 53915,
+        "std": 510,
+        "ci95Low": 53732,
+        "ci95High": 54097,
+        "runs": 30
+      },
+      {
+        "tokenizer": "gpt-o200k",
+        "format": "xml",
+        "dataset": "tabular",
+        "mean": 73278,
+        "std": 64,
+        "ci95Low": 73256,
+        "ci95High": 73301,
+        "runs": 30
+      },
+      {
+        "tokenizer": "claude-api",
+        "format": "xml",
+        "dataset": "tabular",
+        "mean": 93564,
+        "std": 95,
+        "ci95Low": 93530,
+        "ci95High": 93598,
+        "runs": 30
+      },
+      {
+        "tokenizer": "llama-3.1",
+        "format": "xml",
+        "dataset": "tabular",
+        "mean": 73316,
+        "std": 67,
+        "ci95Low": 73292,
+        "ci95High": 73340,
+        "runs": 30
+      },
+      {
+        "tokenizer": "mistral-7b",
+        "format": "xml",
+        "dataset": "tabular",
+        "mean": 109608,
+        "std": 93,
+        "ci95Low": 109575,
+        "ci95High": 109641,
+        "runs": 30
+      },
+      {
+        "tokenizer": "qwen-2.5",
+        "format": "xml",
+        "dataset": "tabular",
+        "mean": 79985,
+        "std": 69,
+        "ci95Low": 79961,
+        "ci95High": 80010,
+        "runs": 30
+      },
+      {
+        "tokenizer": "gemma-2",
+        "format": "xml",
+        "dataset": "tabular",
+        "mean": 91473,
+        "std": 72,
+        "ci95Low": 91447,
+        "ci95High": 91499,
+        "runs": 30
+      },
+      {
+        "tokenizer": "phi-3",
+        "format": "xml",
+        "dataset": "tabular",
+        "mean": 109707,
+        "std": 95,
+        "ci95Low": 109673,
+        "ci95High": 109740,
+        "runs": 30
+      }
+    ]
+  },
+  {
+    "dataset": "nested",
+    "results": [
+      {
+        "tokenizer": "gpt-o200k",
+        "format": "json-pretty",
+        "dataset": "nested",
+        "tokenCount": 109574
+      },
+      {
+        "tokenizer": "claude-api",
+        "format": "json-pretty",
+        "dataset": "nested",
+        "tokenCount": 132665
+      },
+      {
+        "tokenizer": "llama-3.1",
+        "format": "json-pretty",
+        "dataset": "nested",
+        "tokenCount": 109964
+      },
+      {
+        "tokenizer": "mistral-7b",
+        "format": "json-pretty",
+        "dataset": "nested",
+        "tokenCount": 148071
+      },
+      {
+        "tokenizer": "qwen-2.5",
+        "format": "json-pretty",
+        "dataset": "nested",
+        "tokenCount": 124443
+      },
+      {
+        "tokenizer": "gemma-2",
+        "format": "json-pretty",
+        "dataset": "nested",
+        "tokenCount": 138392
+      },
+      {
+        "tokenizer": "phi-3",
+        "format": "json-pretty",
+        "dataset": "nested",
+        "tokenCount": 146198
+      },
+      {
+        "tokenizer": "gpt-o200k",
+        "format": "json-compact",
+        "dataset": "nested",
+        "tokenCount": 69528
+      },
+      {
+        "tokenizer": "claude-api",
+        "format": "json-compact",
+        "dataset": "nested",
+        "tokenCount": 81206
+      },
+      {
+        "tokenizer": "llama-3.1",
+        "format": "json-compact",
+        "dataset": "nested",
+        "tokenCount": 68917
+      },
+      {
+        "tokenizer": "mistral-7b",
+        "format": "json-compact",
+        "dataset": "nested",
+        "tokenCount": 96112
+      },
+      {
+        "tokenizer": "qwen-2.5",
+        "format": "json-compact",
+        "dataset": "nested",
+        "tokenCount": 83396
+      },
+      {
+        "tokenizer": "gemma-2",
+        "format": "json-compact",
+        "dataset": "nested",
+        "tokenCount": 85433
+      },
+      {
+        "tokenizer": "phi-3",
+        "format": "json-compact",
+        "dataset": "nested",
+        "tokenCount": 94240
+      },
+      {
+        "tokenizer": "gpt-o200k",
+        "format": "toon",
+        "dataset": "nested",
+        "tokenCount": 73246
+      },
+      {
+        "tokenizer": "claude-api",
+        "format": "toon",
+        "dataset": "nested",
+        "tokenCount": 83522
+      },
+      {
+        "tokenizer": "llama-3.1",
+        "format": "toon",
+        "dataset": "nested",
+        "tokenCount": 73509
+      },
+      {
+        "tokenizer": "mistral-7b",
+        "format": "toon",
+        "dataset": "nested",
+        "tokenCount": 97460
+      },
+      {
+        "tokenizer": "qwen-2.5",
+        "format": "toon",
+        "dataset": "nested",
+        "tokenCount": 87993
+      },
+      {
+        "tokenizer": "gemma-2",
+        "format": "toon",
+        "dataset": "nested",
+        "tokenCount": 89303
+      },
+      {
+        "tokenizer": "phi-3",
+        "format": "toon",
+        "dataset": "nested",
+        "tokenCount": 97253
+      },
+      {
+        "tokenizer": "gpt-o200k",
+        "format": "yaml",
+        "dataset": "nested",
+        "tokenCount": 85451
+      },
+      {
+        "tokenizer": "claude-api",
+        "format": "yaml",
+        "dataset": "nested",
+        "tokenCount": 95955
+      },
+      {
+        "tokenizer": "llama-3.1",
+        "format": "yaml",
+        "dataset": "nested",
+        "tokenCount": 85214
+      },
+      {
+        "tokenizer": "mistral-7b",
+        "format": "yaml",
+        "dataset": "nested",
+        "tokenCount": 109506
+      },
+      {
+        "tokenizer": "qwen-2.5",
+        "format": "yaml",
+        "dataset": "nested",
+        "tokenCount": 99696
+      },
+      {
+        "tokenizer": "gemma-2",
+        "format": "yaml",
+        "dataset": "nested",
+        "tokenCount": 101506
+      },
+      {
+        "tokenizer": "phi-3",
+        "format": "yaml",
+        "dataset": "nested",
+        "tokenCount": 110070
+      },
+      {
+        "tokenizer": "gpt-o200k",
+        "format": "xml",
+        "dataset": "nested",
+        "tokenCount": 123272
+      },
+      {
+        "tokenizer": "claude-api",
+        "format": "xml",
+        "dataset": "nested",
+        "tokenCount": 148460
+      },
+      {
+        "tokenizer": "llama-3.1",
+        "format": "xml",
+        "dataset": "nested",
+        "tokenCount": 122767
+      },
+      {
+        "tokenizer": "mistral-7b",
+        "format": "xml",
+        "dataset": "nested",
+        "tokenCount": 165090
+      },
+      {
+        "tokenizer": "qwen-2.5",
+        "format": "xml",
+        "dataset": "nested",
+        "tokenCount": 137246
+      },
+      {
+        "tokenizer": "gemma-2",
+        "format": "xml",
+        "dataset": "nested",
+        "tokenCount": 151953
+      },
+      {
+        "tokenizer": "phi-3",
+        "format": "xml",
+        "dataset": "nested",
+        "tokenCount": 160765
+      }
+    ],
+    "bootstrap": [
+      {
+        "tokenizer": "gpt-o200k",
+        "format": "json-pretty",
+        "dataset": "nested",
+        "mean": 54759,
+        "std": 485,
+        "ci95Low": 54586,
+        "ci95High": 54933,
+        "runs": 30
+      },
+      {
+        "tokenizer": "claude-api",
+        "format": "json-pretty",
+        "dataset": "nested",
+        "mean": 66298,
+        "std": 677,
+        "ci95Low": 66056,
+        "ci95High": 66540,
+        "runs": 30
+      },
+      {
+        "tokenizer": "llama-3.1",
+        "format": "json-pretty",
+        "dataset": "nested",
+        "mean": 55096,
+        "std": 795,
+        "ci95Low": 54811,
+        "ci95High": 55381,
+        "runs": 30
+      },
+      {
+        "tokenizer": "mistral-7b",
+        "format": "json-pretty",
+        "dataset": "nested",
+        "mean": 74127,
+        "std": 962,
+        "ci95Low": 73783,
+        "ci95High": 74471,
+        "runs": 30
+      },
+      {
+        "tokenizer": "qwen-2.5",
+        "format": "json-pretty",
+        "dataset": "nested",
+        "mean": 62223,
+        "std": 618,
+        "ci95Low": 62002,
+        "ci95High": 62444,
+        "runs": 30
+      },
+      {
+        "tokenizer": "gemma-2",
+        "format": "json-pretty",
+        "dataset": "nested",
+        "mean": 69189,
+        "std": 847,
+        "ci95Low": 68886,
+        "ci95High": 69492,
+        "runs": 30
+      },
+      {
+        "tokenizer": "phi-3",
+        "format": "json-pretty",
+        "dataset": "nested",
+        "mean": 72922,
+        "std": 988,
+        "ci95Low": 72568,
+        "ci95High": 73275,
+        "runs": 30
+      },
+      {
+        "tokenizer": "gpt-o200k",
+        "format": "json-compact",
+        "dataset": "nested",
+        "mean": 34718,
+        "std": 450,
+        "ci95Low": 34557,
+        "ci95High": 34879,
+        "runs": 30
+      },
+      {
+        "tokenizer": "claude-api",
+        "format": "json-compact",
+        "dataset": "nested",
+        "mean": 40562,
+        "std": 475,
+        "ci95Low": 40392,
+        "ci95High": 40732,
+        "runs": 30
+      },
+      {
+        "tokenizer": "llama-3.1",
+        "format": "json-compact",
+        "dataset": "nested",
+        "mean": 34342,
+        "std": 429,
+        "ci95Low": 34189,
+        "ci95High": 34495,
+        "runs": 30
+      },
+      {
+        "tokenizer": "mistral-7b",
+        "format": "json-compact",
+        "dataset": "nested",
+        "mean": 48170,
+        "std": 609,
+        "ci95Low": 47952,
+        "ci95High": 48388,
+        "runs": 30
+      },
+      {
+        "tokenizer": "qwen-2.5",
+        "format": "json-compact",
+        "dataset": "nested",
+        "mean": 41689,
+        "std": 464,
+        "ci95Low": 41523,
+        "ci95High": 41855,
+        "runs": 30
+      },
+      {
+        "tokenizer": "gemma-2",
+        "format": "json-compact",
+        "dataset": "nested",
+        "mean": 42656,
+        "std": 478,
+        "ci95Low": 42485,
+        "ci95High": 42827,
+        "runs": 30
+      },
+      {
+        "tokenizer": "phi-3",
+        "format": "json-compact",
+        "dataset": "nested",
+        "mean": 47167,
+        "std": 482,
+        "ci95Low": 46995,
+        "ci95High": 47340,
+        "runs": 30
+      },
+      {
+        "tokenizer": "gpt-o200k",
+        "format": "toon",
+        "dataset": "nested",
+        "mean": 36566,
+        "std": 316,
+        "ci95Low": 36453,
+        "ci95High": 36679,
+        "runs": 30
+      },
+      {
+        "tokenizer": "claude-api",
+        "format": "toon",
+        "dataset": "nested",
+        "mean": 41809,
+        "std": 430,
+        "ci95Low": 41655,
+        "ci95High": 41962,
+        "runs": 30
+      },
+      {
+        "tokenizer": "llama-3.1",
+        "format": "toon",
+        "dataset": "nested",
+        "mean": 36843,
+        "std": 300,
+        "ci95Low": 36736,
+        "ci95High": 36951,
+        "runs": 30
+      },
+      {
+        "tokenizer": "mistral-7b",
+        "format": "toon",
+        "dataset": "nested",
+        "mean": 48583,
+        "std": 392,
+        "ci95Low": 48443,
+        "ci95High": 48723,
+        "runs": 30
+      },
+      {
+        "tokenizer": "qwen-2.5",
+        "format": "toon",
+        "dataset": "nested",
+        "mean": 43949,
+        "std": 358,
+        "ci95Low": 43821,
+        "ci95High": 44077,
+        "runs": 30
+      },
+      {
+        "tokenizer": "gemma-2",
+        "format": "toon",
+        "dataset": "nested",
+        "mean": 44665,
+        "std": 428,
+        "ci95Low": 44512,
+        "ci95High": 44818,
+        "runs": 30
+      },
+      {
+        "tokenizer": "phi-3",
+        "format": "toon",
+        "dataset": "nested",
+        "mean": 48607,
+        "std": 366,
+        "ci95Low": 48476,
+        "ci95High": 48738,
+        "runs": 30
+      },
+      {
+        "tokenizer": "gpt-o200k",
+        "format": "yaml",
+        "dataset": "nested",
+        "mean": 34454,
+        "std": 753,
+        "ci95Low": 34184,
+        "ci95High": 34723,
+        "runs": 30
+      },
+      {
+        "tokenizer": "claude-api",
+        "format": "yaml",
+        "dataset": "nested",
+        "mean": 38286,
+        "std": 941,
+        "ci95Low": 37949,
+        "ci95High": 38623,
+        "runs": 30
+      },
+      {
+        "tokenizer": "llama-3.1",
+        "format": "yaml",
+        "dataset": "nested",
+        "mean": 34176,
+        "std": 907,
+        "ci95Low": 33852,
+        "ci95High": 34501,
+        "runs": 30
+      },
+      {
+        "tokenizer": "mistral-7b",
+        "format": "yaml",
+        "dataset": "nested",
+        "mean": 43950,
+        "std": 1137,
+        "ci95Low": 43543,
+        "ci95High": 44357,
+        "runs": 30
+      },
+      {
+        "tokenizer": "qwen-2.5",
+        "format": "yaml",
+        "dataset": "nested",
+        "mean": 39619,
+        "std": 985,
+        "ci95Low": 39267,
+        "ci95High": 39972,
+        "runs": 30
+      },
+      {
+        "tokenizer": "gemma-2",
+        "format": "yaml",
+        "dataset": "nested",
+        "mean": 41012,
+        "std": 1062,
+        "ci95Low": 40632,
+        "ci95High": 41391,
+        "runs": 30
+      },
+      {
+        "tokenizer": "phi-3",
+        "format": "yaml",
+        "dataset": "nested",
+        "mean": 43803,
+        "std": 1003,
+        "ci95Low": 43444,
+        "ci95High": 44161,
+        "runs": 30
+      },
+      {
+        "tokenizer": "gpt-o200k",
+        "format": "xml",
+        "dataset": "nested",
+        "mean": 61616,
+        "std": 735,
+        "ci95Low": 61353,
+        "ci95High": 61879,
+        "runs": 30
+      },
+      {
+        "tokenizer": "claude-api",
+        "format": "xml",
+        "dataset": "nested",
+        "mean": 74420,
+        "std": 926,
+        "ci95Low": 74089,
+        "ci95High": 74752,
+        "runs": 30
+      },
+      {
+        "tokenizer": "llama-3.1",
+        "format": "xml",
+        "dataset": "nested",
+        "mean": 61341,
+        "std": 659,
+        "ci95Low": 61105,
+        "ci95High": 61577,
+        "runs": 30
+      },
+      {
+        "tokenizer": "mistral-7b",
+        "format": "xml",
+        "dataset": "nested",
+        "mean": 82279,
+        "std": 995,
+        "ci95Low": 81923,
+        "ci95High": 82635,
+        "runs": 30
+      },
+      {
+        "tokenizer": "qwen-2.5",
+        "format": "xml",
+        "dataset": "nested",
+        "mean": 68703,
+        "std": 915,
+        "ci95Low": 68375,
+        "ci95High": 69030,
+        "runs": 30
+      },
+      {
+        "tokenizer": "gemma-2",
+        "format": "xml",
+        "dataset": "nested",
+        "mean": 76139,
+        "std": 1170,
+        "ci95Low": 75721,
+        "ci95High": 76558,
+        "runs": 30
+      },
+      {
+        "tokenizer": "phi-3",
+        "format": "xml",
+        "dataset": "nested",
+        "mean": 80355,
+        "std": 1062,
+        "ci95Low": 79975,
+        "ci95High": 80735,
+        "runs": 30
+      }
+    ]
+  },
+  {
+    "dataset": "analytics",
+    "results": [
+      {
+        "tokenizer": "gpt-o200k",
+        "format": "json-pretty",
+        "dataset": "analytics",
+        "tokenCount": 22254
+      },
+      {
+        "tokenizer": "claude-api",
+        "format": "json-pretty",
+        "dataset": "analytics",
+        "tokenCount": 24454
+      },
+      {
+        "tokenizer": "llama-3.1",
+        "format": "json-pretty",
+        "dataset": "analytics",
+        "tokenCount": 22255
+      },
+      {
+        "tokenizer": "mistral-7b",
+        "format": "json-pretty",
+        "dataset": "analytics",
+        "tokenCount": 29849
+      },
+      {
+        "tokenizer": "qwen-2.5",
+        "format": "json-pretty",
+        "dataset": "analytics",
+        "tokenCount": 26925
+      },
+      {
+        "tokenizer": "gemma-2",
+        "format": "json-pretty",
+        "dataset": "analytics",
+        "tokenCount": 28389
+      },
+      {
+        "tokenizer": "phi-3",
+        "format": "json-pretty",
+        "dataset": "analytics",
+        "tokenCount": 29849
+      },
+      {
+        "tokenizer": "gpt-o200k",
+        "format": "json-compact",
+        "dataset": "analytics",
+        "tokenCount": 14220
+      },
+      {
+        "tokenizer": "claude-api",
+        "format": "json-compact",
+        "dataset": "analytics",
+        "tokenCount": 14227
+      },
+      {
+        "tokenizer": "llama-3.1",
+        "format": "json-compact",
+        "dataset": "analytics",
+        "tokenCount": 14220
+      },
+      {
+        "tokenizer": "mistral-7b",
+        "format": "json-compact",
+        "dataset": "analytics",
+        "tokenCount": 19622
+      },
+      {
+        "tokenizer": "qwen-2.5",
+        "format": "json-compact",
+        "dataset": "analytics",
+        "tokenCount": 18890
+      },
+      {
+        "tokenizer": "gemma-2",
+        "format": "json-compact",
+        "dataset": "analytics",
+        "tokenCount": 18161
+      },
+      {
+        "tokenizer": "phi-3",
+        "format": "json-compact",
+        "dataset": "analytics",
+        "tokenCount": 19622
+      },
+      {
+        "tokenizer": "gpt-o200k",
+        "format": "toon",
+        "dataset": "analytics",
+        "tokenCount": 9124
+      },
+      {
+        "tokenizer": "claude-api",
+        "format": "toon",
+        "dataset": "analytics",
+        "tokenCount": 8767
+      },
+      {
+        "tokenizer": "llama-3.1",
+        "format": "toon",
+        "dataset": "analytics",
+        "tokenCount": 9125
+      },
+      {
+        "tokenizer": "mistral-7b",
+        "format": "toon",
+        "dataset": "analytics",
+        "tokenCount": 13435
+      },
+      {
+        "tokenizer": "qwen-2.5",
+        "format": "toon",
+        "dataset": "analytics",
+        "tokenCount": 13797
+      },
+      {
+        "tokenizer": "gemma-2",
+        "format": "toon",
+        "dataset": "analytics",
+        "tokenCount": 13431
+      },
+      {
+        "tokenizer": "phi-3",
+        "format": "toon",
+        "dataset": "analytics",
+        "tokenCount": 13434
+      },
+      {
+        "tokenizer": "gpt-o200k",
+        "format": "yaml",
+        "dataset": "analytics",
+        "tokenCount": 17867
+      },
+      {
+        "tokenizer": "claude-api",
+        "format": "yaml",
+        "dataset": "analytics",
+        "tokenCount": 18604
+      },
+      {
+        "tokenizer": "llama-3.1",
+        "format": "yaml",
+        "dataset": "analytics",
+        "tokenCount": 17868
+      },
+      {
+        "tokenizer": "mistral-7b",
+        "format": "yaml",
+        "dataset": "analytics",
+        "tokenCount": 23635
+      },
+      {
+        "tokenizer": "qwen-2.5",
+        "format": "yaml",
+        "dataset": "analytics",
+        "tokenCount": 22538
+      },
+      {
+        "tokenizer": "gemma-2",
+        "format": "yaml",
+        "dataset": "analytics",
+        "tokenCount": 22540
+      },
+      {
+        "tokenizer": "phi-3",
+        "format": "yaml",
+        "dataset": "analytics",
+        "tokenCount": 23634
+      },
+      {
+        "tokenizer": "gpt-o200k",
+        "format": "xml",
+        "dataset": "analytics",
+        "tokenCount": 26625
+      },
+      {
+        "tokenizer": "claude-api",
+        "format": "xml",
+        "dataset": "analytics",
+        "tokenCount": 28821
+      },
+      {
+        "tokenizer": "llama-3.1",
+        "format": "xml",
+        "dataset": "analytics",
+        "tokenCount": 26626
+      },
+      {
+        "tokenizer": "mistral-7b",
+        "format": "xml",
+        "dataset": "analytics",
+        "tokenCount": 34947
+      },
+      {
+        "tokenizer": "qwen-2.5",
+        "format": "xml",
+        "dataset": "analytics",
+        "tokenCount": 31296
+      },
+      {
+        "tokenizer": "gemma-2",
+        "format": "xml",
+        "dataset": "analytics",
+        "tokenCount": 32027
+      },
+      {
+        "tokenizer": "phi-3",
+        "format": "xml",
+        "dataset": "analytics",
+        "tokenCount": 35676
+      }
+    ],
+    "bootstrap": [
+      {
+        "tokenizer": "gpt-o200k",
+        "format": "json-pretty",
+        "dataset": "analytics",
+        "mean": 11100,
+        "std": 3,
+        "ci95Low": 11099,
+        "ci95High": 11101,
+        "runs": 30
+      },
+      {
+        "tokenizer": "claude-api",
+        "format": "json-pretty",
+        "dataset": "analytics",
+        "mean": 12203,
+        "std": 3,
+        "ci95Low": 12202,
+        "ci95High": 12204,
+        "runs": 30
+      },
+      {
+        "tokenizer": "llama-3.1",
+        "format": "json-pretty",
+        "dataset": "analytics",
+        "mean": 11102,
+        "std": 3,
+        "ci95Low": 11101,
+        "ci95High": 11103,
+        "runs": 30
+      },
+      {
+        "tokenizer": "mistral-7b",
+        "format": "json-pretty",
+        "dataset": "analytics",
+        "mean": 14889,
+        "std": 10,
+        "ci95Low": 14885,
+        "ci95High": 14892,
+        "runs": 30
+      },
+      {
+        "tokenizer": "qwen-2.5",
+        "format": "json-pretty",
+        "dataset": "analytics",
+        "mean": 13431,
+        "std": 10,
+        "ci95Low": 13427,
+        "ci95High": 13434,
+        "runs": 30
+      },
+      {
+        "tokenizer": "gemma-2",
+        "format": "json-pretty",
+        "dataset": "analytics",
+        "mean": 14161,
+        "std": 10,
+        "ci95Low": 14158,
+        "ci95High": 14165,
+        "runs": 30
+      },
+      {
+        "tokenizer": "phi-3",
+        "format": "json-pretty",
+        "dataset": "analytics",
+        "mean": 14889,
+        "std": 10,
+        "ci95Low": 14886,
+        "ci95High": 14893,
+        "runs": 30
+      },
+      {
+        "tokenizer": "gpt-o200k",
+        "format": "json-compact",
+        "dataset": "analytics",
+        "mean": 7093,
+        "std": 3,
+        "ci95Low": 7091,
+        "ci95High": 7094,
+        "runs": 30
+      },
+      {
+        "tokenizer": "claude-api",
+        "format": "json-compact",
+        "dataset": "analytics",
+        "mean": 7100,
+        "std": 4,
+        "ci95Low": 7099,
+        "ci95High": 7101,
+        "runs": 30
+      },
+      {
+        "tokenizer": "llama-3.1",
+        "format": "json-compact",
+        "dataset": "analytics",
+        "mean": 7092,
+        "std": 3,
+        "ci95Low": 7091,
+        "ci95High": 7093,
+        "runs": 30
+      },
+      {
+        "tokenizer": "mistral-7b",
+        "format": "json-compact",
+        "dataset": "analytics",
+        "mean": 9790,
+        "std": 10,
+        "ci95Low": 9786,
+        "ci95High": 9793,
+        "runs": 30
+      },
+      {
+        "tokenizer": "qwen-2.5",
+        "format": "json-compact",
+        "dataset": "analytics",
+        "mean": 9421,
+        "std": 9,
+        "ci95Low": 9418,
+        "ci95High": 9425,
+        "runs": 30
+      },
+      {
+        "tokenizer": "gemma-2",
+        "format": "json-compact",
+        "dataset": "analytics",
+        "mean": 9057,
+        "std": 9,
+        "ci95Low": 9053,
+        "ci95High": 9060,
+        "runs": 30
+      },
+      {
+        "tokenizer": "phi-3",
+        "format": "json-compact",
+        "dataset": "analytics",
+        "mean": 9786,
+        "std": 10,
+        "ci95Low": 9783,
+        "ci95High": 9790,
+        "runs": 30
+      },
+      {
+        "tokenizer": "gpt-o200k",
+        "format": "toon",
+        "dataset": "analytics",
+        "mean": 4559,
+        "std": 4,
+        "ci95Low": 4557,
+        "ci95High": 4560,
+        "runs": 30
+      },
+      {
+        "tokenizer": "claude-api",
+        "format": "toon",
+        "dataset": "analytics",
+        "mean": 4386,
+        "std": 3,
+        "ci95Low": 4385,
+        "ci95High": 4387,
+        "runs": 30
+      },
+      {
+        "tokenizer": "llama-3.1",
+        "format": "toon",
+        "dataset": "analytics",
+        "mean": 4559,
+        "std": 3,
+        "ci95Low": 4558,
+        "ci95High": 4561,
+        "runs": 30
+      },
+      {
+        "tokenizer": "mistral-7b",
+        "format": "toon",
+        "dataset": "analytics",
+        "mean": 6711,
+        "std": 10,
+        "ci95Low": 6707,
+        "ci95High": 6714,
+        "runs": 30
+      },
+      {
+        "tokenizer": "qwen-2.5",
+        "format": "toon",
+        "dataset": "analytics",
+        "mean": 6893,
+        "std": 10,
+        "ci95Low": 6890,
+        "ci95High": 6897,
+        "runs": 30
+      },
+      {
+        "tokenizer": "gemma-2",
+        "format": "toon",
+        "dataset": "analytics",
+        "mean": 6708,
+        "std": 11,
+        "ci95Low": 6704,
+        "ci95High": 6712,
+        "runs": 30
+      },
+      {
+        "tokenizer": "phi-3",
+        "format": "toon",
+        "dataset": "analytics",
+        "mean": 6708,
+        "std": 9,
+        "ci95Low": 6705,
+        "ci95High": 6711,
+        "runs": 30
+      },
+      {
+        "tokenizer": "gpt-o200k",
+        "format": "yaml",
+        "dataset": "analytics",
+        "mean": 7406,
+        "std": 129,
+        "ci95Low": 7360,
+        "ci95High": 7452,
+        "runs": 30
+      },
+      {
+        "tokenizer": "claude-api",
+        "format": "yaml",
+        "dataset": "analytics",
+        "mean": 7725,
+        "std": 128,
+        "ci95Low": 7679,
+        "ci95High": 7771,
+        "runs": 30
+      },
+      {
+        "tokenizer": "llama-3.1",
+        "format": "yaml",
+        "dataset": "analytics",
+        "mean": 7429,
+        "std": 162,
+        "ci95Low": 7371,
+        "ci95High": 7486,
+        "runs": 30
+      },
+      {
+        "tokenizer": "mistral-7b",
+        "format": "yaml",
+        "dataset": "analytics",
+        "mean": 9755,
+        "std": 238,
+        "ci95Low": 9670,
+        "ci95High": 9841,
+        "runs": 30
+      },
+      {
+        "tokenizer": "qwen-2.5",
+        "format": "yaml",
+        "dataset": "analytics",
+        "mean": 9205,
+        "std": 270,
+        "ci95Low": 9109,
+        "ci95High": 9302,
+        "runs": 30
+      },
+      {
+        "tokenizer": "gemma-2",
+        "format": "yaml",
+        "dataset": "analytics",
+        "mean": 9260,
+        "std": 266,
+        "ci95Low": 9165,
+        "ci95High": 9355,
+        "runs": 30
+      },
+      {
+        "tokenizer": "phi-3",
+        "format": "yaml",
+        "dataset": "analytics",
+        "mean": 9730,
+        "std": 224,
+        "ci95Low": 9650,
+        "ci95High": 9810,
+        "runs": 30
+      },
+      {
+        "tokenizer": "gpt-o200k",
+        "format": "xml",
+        "dataset": "analytics",
+        "mean": 13276,
+        "std": 4,
+        "ci95Low": 13274,
+        "ci95High": 13277,
+        "runs": 30
+      },
+      {
+        "tokenizer": "claude-api",
+        "format": "xml",
+        "dataset": "analytics",
+        "mean": 14375,
+        "std": 3,
+        "ci95Low": 14374,
+        "ci95High": 14376,
+        "runs": 30
+      },
+      {
+        "tokenizer": "llama-3.1",
+        "format": "xml",
+        "dataset": "analytics",
+        "mean": 13278,
+        "std": 3,
+        "ci95Low": 13277,
+        "ci95High": 13279,
+        "runs": 30
+      },
+      {
+        "tokenizer": "mistral-7b",
+        "format": "xml",
+        "dataset": "analytics",
+        "mean": 17428,
+        "std": 7,
+        "ci95Low": 17426,
+        "ci95High": 17431,
+        "runs": 30
+      },
+      {
+        "tokenizer": "qwen-2.5",
+        "format": "xml",
+        "dataset": "analytics",
+        "mean": 15610,
+        "std": 9,
+        "ci95Low": 15607,
+        "ci95High": 15613,
+        "runs": 30
+      },
+      {
+        "tokenizer": "gemma-2",
+        "format": "xml",
+        "dataset": "analytics",
+        "mean": 15970,
+        "std": 11,
+        "ci95Low": 15966,
+        "ci95High": 15974,
+        "runs": 30
+      },
+      {
+        "tokenizer": "phi-3",
+        "format": "xml",
+        "dataset": "analytics",
+        "mean": 17789,
+        "std": 10,
+        "ci95Low": 17786,
+        "ci95High": 17793,
+        "runs": 30
+      }
+    ]
+  },
+  {
+    "dataset": "github",
+    "results": [
+      {
+        "tokenizer": "gpt-o200k",
+        "format": "json-pretty",
+        "dataset": "github",
+        "tokenCount": 15144
+      },
+      {
+        "tokenizer": "claude-api",
+        "format": "json-pretty",
+        "dataset": "github",
+        "tokenCount": 17365
+      },
+      {
+        "tokenizer": "llama-3.1",
+        "format": "json-pretty",
+        "dataset": "github",
+        "tokenCount": 14976
+      },
+      {
+        "tokenizer": "mistral-7b",
+        "format": "json-pretty",
+        "dataset": "github",
+        "tokenCount": 20771
+      },
+      {
+        "tokenizer": "qwen-2.5",
+        "format": "json-pretty",
+        "dataset": "github",
+        "tokenCount": 18455
+      },
+      {
+        "tokenizer": "gemma-2",
+        "format": "json-pretty",
+        "dataset": "github",
+        "tokenCount": 19536
+      },
+      {
+        "tokenizer": "phi-3",
+        "format": "json-pretty",
+        "dataset": "github",
+        "tokenCount": 20959
+      },
+      {
+        "tokenizer": "gpt-o200k",
+        "format": "json-compact",
+        "dataset": "github",
+        "tokenCount": 11454
+      },
+      {
+        "tokenizer": "claude-api",
+        "format": "json-compact",
+        "dataset": "github",
+        "tokenCount": 12502
+      },
+      {
+        "tokenizer": "llama-3.1",
+        "format": "json-compact",
+        "dataset": "github",
+        "tokenCount": 11284
+      },
+      {
+        "tokenizer": "mistral-7b",
+        "format": "json-compact",
+        "dataset": "github",
+        "tokenCount": 15911
+      },
+      {
+        "tokenizer": "qwen-2.5",
+        "format": "json-compact",
+        "dataset": "github",
+        "tokenCount": 14763
+      },
+      {
+        "tokenizer": "gemma-2",
+        "format": "json-compact",
+        "dataset": "github",
+        "tokenCount": 14677
+      },
+      {
+        "tokenizer": "phi-3",
+        "format": "json-compact",
+        "dataset": "github",
+        "tokenCount": 16098
+      },
+      {
+        "tokenizer": "gpt-o200k",
+        "format": "toon",
+        "dataset": "github",
+        "tokenCount": 8744
+      },
+      {
+        "tokenizer": "claude-api",
+        "format": "toon",
+        "dataset": "github",
+        "tokenCount": 9234
+      },
+      {
+        "tokenizer": "llama-3.1",
+        "format": "toon",
+        "dataset": "github",
+        "tokenCount": 8775
+      },
+      {
+        "tokenizer": "mistral-7b",
+        "format": "toon",
+        "dataset": "github",
+        "tokenCount": 12843
+      },
+      {
+        "tokenizer": "qwen-2.5",
+        "format": "toon",
+        "dataset": "github",
+        "tokenCount": 12255
+      },
+      {
+        "tokenizer": "gemma-2",
+        "format": "toon",
+        "dataset": "github",
+        "tokenCount": 12284
+      },
+      {
+        "tokenizer": "phi-3",
+        "format": "toon",
+        "dataset": "github",
+        "tokenCount": 12928
+      },
+      {
+        "tokenizer": "gpt-o200k",
+        "format": "yaml",
+        "dataset": "github",
+        "tokenCount": 13128
+      },
+      {
+        "tokenizer": "claude-api",
+        "format": "yaml",
+        "dataset": "github",
+        "tokenCount": 14439
+      },
+      {
+        "tokenizer": "llama-3.1",
+        "format": "yaml",
+        "dataset": "github",
+        "tokenCount": 12962
+      },
+      {
+        "tokenizer": "mistral-7b",
+        "format": "yaml",
+        "dataset": "github",
+        "tokenCount": 17535
+      },
+      {
+        "tokenizer": "qwen-2.5",
+        "format": "yaml",
+        "dataset": "github",
+        "tokenCount": 16454
+      },
+      {
+        "tokenizer": "gemma-2",
+        "format": "yaml",
+        "dataset": "github",
+        "tokenCount": 16618
+      },
+      {
+        "tokenizer": "phi-3",
+        "format": "yaml",
+        "dataset": "github",
+        "tokenCount": 17711
+      },
+      {
+        "tokenizer": "gpt-o200k",
+        "format": "xml",
+        "dataset": "github",
+        "tokenCount": 17095
+      },
+      {
+        "tokenizer": "claude-api",
+        "format": "xml",
+        "dataset": "github",
+        "tokenCount": 19760
+      },
+      {
+        "tokenizer": "llama-3.1",
+        "format": "xml",
+        "dataset": "github",
+        "tokenCount": 16700
+      },
+      {
+        "tokenizer": "mistral-7b",
+        "format": "xml",
+        "dataset": "github",
+        "tokenCount": 23361
+      },
+      {
+        "tokenizer": "qwen-2.5",
+        "format": "xml",
+        "dataset": "github",
+        "tokenCount": 20179
+      },
+      {
+        "tokenizer": "gemma-2",
+        "format": "xml",
+        "dataset": "github",
+        "tokenCount": 21026
+      },
+      {
+        "tokenizer": "phi-3",
+        "format": "xml",
+        "dataset": "github",
+        "tokenCount": 23653
+      }
+    ],
+    "bootstrap": [
+      {
+        "tokenizer": "gpt-o200k",
+        "format": "json-pretty",
+        "dataset": "github",
+        "mean": 7561,
+        "std": 117,
+        "ci95Low": 7519,
+        "ci95High": 7603,
+        "runs": 30
+      },
+      {
+        "tokenizer": "claude-api",
+        "format": "json-pretty",
+        "dataset": "github",
+        "mean": 8664,
+        "std": 163,
+        "ci95Low": 8606,
+        "ci95High": 8722,
+        "runs": 30
+      },
+      {
+        "tokenizer": "llama-3.1",
+        "format": "json-pretty",
+        "dataset": "github",
+        "mean": 7520,
+        "std": 102,
+        "ci95Low": 7484,
+        "ci95High": 7557,
+        "runs": 30
+      },
+      {
+        "tokenizer": "mistral-7b",
+        "format": "json-pretty",
+        "dataset": "github",
+        "mean": 10397,
+        "std": 136,
+        "ci95Low": 10349,
+        "ci95High": 10446,
+        "runs": 30
+      },
+      {
+        "tokenizer": "qwen-2.5",
+        "format": "json-pretty",
+        "dataset": "github",
+        "mean": 9206,
+        "std": 136,
+        "ci95Low": 9158,
+        "ci95High": 9255,
+        "runs": 30
+      },
+      {
+        "tokenizer": "gemma-2",
+        "format": "json-pretty",
+        "dataset": "github",
+        "mean": 9750,
+        "std": 118,
+        "ci95Low": 9707,
+        "ci95High": 9792,
+        "runs": 30
+      },
+      {
+        "tokenizer": "phi-3",
+        "format": "json-pretty",
+        "dataset": "github",
+        "mean": 10492,
+        "std": 142,
+        "ci95Low": 10441,
+        "ci95High": 10543,
+        "runs": 30
+      },
+      {
+        "tokenizer": "gpt-o200k",
+        "format": "json-compact",
+        "dataset": "github",
+        "mean": 5703,
+        "std": 114,
+        "ci95Low": 5662,
+        "ci95High": 5743,
+        "runs": 30
+      },
+      {
+        "tokenizer": "claude-api",
+        "format": "json-compact",
+        "dataset": "github",
+        "mean": 6263,
+        "std": 153,
+        "ci95Low": 6208,
+        "ci95High": 6317,
+        "runs": 30
+      },
+      {
+        "tokenizer": "llama-3.1",
+        "format": "json-compact",
+        "dataset": "github",
+        "mean": 5677,
+        "std": 137,
+        "ci95Low": 5628,
+        "ci95High": 5726,
+        "runs": 30
+      },
+      {
+        "tokenizer": "mistral-7b",
+        "format": "json-compact",
+        "dataset": "github",
+        "mean": 7952,
+        "std": 131,
+        "ci95Low": 7906,
+        "ci95High": 7999,
+        "runs": 30
+      },
+      {
+        "tokenizer": "qwen-2.5",
+        "format": "json-compact",
+        "dataset": "github",
+        "mean": 7359,
+        "std": 99,
+        "ci95Low": 7323,
+        "ci95High": 7395,
+        "runs": 30
+      },
+      {
+        "tokenizer": "gemma-2",
+        "format": "json-compact",
+        "dataset": "github",
+        "mean": 7315,
+        "std": 130,
+        "ci95Low": 7269,
+        "ci95High": 7361,
+        "runs": 30
+      },
+      {
+        "tokenizer": "phi-3",
+        "format": "json-compact",
+        "dataset": "github",
+        "mean": 8006,
+        "std": 145,
+        "ci95Low": 7954,
+        "ci95High": 8058,
+        "runs": 30
+      },
+      {
+        "tokenizer": "gpt-o200k",
+        "format": "toon",
+        "dataset": "github",
+        "mean": 4414,
+        "std": 116,
+        "ci95Low": 4372,
+        "ci95High": 4455,
+        "runs": 30
+      },
+      {
+        "tokenizer": "claude-api",
+        "format": "toon",
+        "dataset": "github",
+        "mean": 4705,
+        "std": 194,
+        "ci95Low": 4635,
+        "ci95High": 4774,
+        "runs": 30
+      },
+      {
+        "tokenizer": "llama-3.1",
+        "format": "toon",
+        "dataset": "github",
+        "mean": 4403,
+        "std": 125,
+        "ci95Low": 4359,
+        "ci95High": 4448,
+        "runs": 30
+      },
+      {
+        "tokenizer": "mistral-7b",
+        "format": "toon",
+        "dataset": "github",
+        "mean": 6438,
+        "std": 169,
+        "ci95Low": 6378,
+        "ci95High": 6499,
+        "runs": 30
+      },
+      {
+        "tokenizer": "qwen-2.5",
+        "format": "toon",
+        "dataset": "github",
+        "mean": 6155,
+        "std": 116,
+        "ci95Low": 6113,
+        "ci95High": 6196,
+        "runs": 30
+      },
+      {
+        "tokenizer": "gemma-2",
+        "format": "toon",
+        "dataset": "github",
+        "mean": 6147,
+        "std": 145,
+        "ci95Low": 6096,
+        "ci95High": 6199,
+        "runs": 30
+      },
+      {
+        "tokenizer": "phi-3",
+        "format": "toon",
+        "dataset": "github",
+        "mean": 6462,
+        "std": 145,
+        "ci95Low": 6410,
+        "ci95High": 6514,
+        "runs": 30
+      },
+      {
+        "tokenizer": "gpt-o200k",
+        "format": "yaml",
+        "dataset": "github",
+        "mean": 5224,
+        "std": 255,
+        "ci95Low": 5133,
+        "ci95High": 5315,
+        "runs": 30
+      },
+      {
+        "tokenizer": "claude-api",
+        "format": "yaml",
+        "dataset": "github",
+        "mean": 5882,
+        "std": 373,
+        "ci95Low": 5749,
+        "ci95High": 6016,
+        "runs": 30
+      },
+      {
+        "tokenizer": "llama-3.1",
+        "format": "yaml",
+        "dataset": "github",
+        "mean": 5180,
+        "std": 315,
+        "ci95Low": 5067,
+        "ci95High": 5293,
+        "runs": 30
+      },
+      {
+        "tokenizer": "mistral-7b",
+        "format": "yaml",
+        "dataset": "github",
+        "mean": 7184,
+        "std": 379,
+        "ci95Low": 7049,
+        "ci95High": 7320,
+        "runs": 30
+      },
+      {
+        "tokenizer": "qwen-2.5",
+        "format": "yaml",
+        "dataset": "github",
+        "mean": 6666,
+        "std": 332,
+        "ci95Low": 6547,
+        "ci95High": 6785,
+        "runs": 30
+      },
+      {
+        "tokenizer": "gemma-2",
+        "format": "yaml",
+        "dataset": "github",
+        "mean": 6720,
+        "std": 377,
+        "ci95Low": 6586,
+        "ci95High": 6855,
+        "runs": 30
+      },
+      {
+        "tokenizer": "phi-3",
+        "format": "yaml",
+        "dataset": "github",
+        "mean": 6868,
+        "std": 384,
+        "ci95Low": 6731,
+        "ci95High": 7006,
+        "runs": 30
+      },
+      {
+        "tokenizer": "gpt-o200k",
+        "format": "xml",
+        "dataset": "github",
+        "mean": 8558,
+        "std": 122,
+        "ci95Low": 8514,
+        "ci95High": 8601,
+        "runs": 30
+      },
+      {
+        "tokenizer": "claude-api",
+        "format": "xml",
+        "dataset": "github",
+        "mean": 9878,
+        "std": 127,
+        "ci95Low": 9832,
+        "ci95High": 9923,
+        "runs": 30
+      },
+      {
+        "tokenizer": "llama-3.1",
+        "format": "xml",
+        "dataset": "github",
+        "mean": 8343,
+        "std": 106,
+        "ci95Low": 8305,
+        "ci95High": 8380,
+        "runs": 30
+      },
+      {
+        "tokenizer": "mistral-7b",
+        "format": "xml",
+        "dataset": "github",
+        "mean": 11675,
+        "std": 144,
+        "ci95Low": 11623,
+        "ci95High": 11726,
+        "runs": 30
+      },
+      {
+        "tokenizer": "qwen-2.5",
+        "format": "xml",
+        "dataset": "github",
+        "mean": 10077,
+        "std": 108,
+        "ci95Low": 10038,
+        "ci95High": 10115,
+        "runs": 30
+      },
+      {
+        "tokenizer": "gemma-2",
+        "format": "xml",
+        "dataset": "github",
+        "mean": 10528,
+        "std": 123,
+        "ci95Low": 10484,
+        "ci95High": 10572,
+        "runs": 30
+      },
+      {
+        "tokenizer": "phi-3",
+        "format": "xml",
+        "dataset": "github",
+        "mean": 11838,
+        "std": 197,
+        "ci95Low": 11768,
+        "ci95High": 11909,
+        "runs": 30
+      }
+    ]
+  },
+  {
+    "dataset": "event-logs",
+    "results": [
+      {
+        "tokenizer": "gpt-o200k",
+        "format": "json-pretty",
+        "dataset": "event-logs",
+        "tokenCount": 181141
+      },
+      {
+        "tokenizer": "claude-api",
+        "format": "json-pretty",
+        "dataset": "event-logs",
+        "tokenCount": 203878
+      },
+      {
+        "tokenizer": "llama-3.1",
+        "format": "json-pretty",
+        "dataset": "event-logs",
+        "tokenCount": 178770
+      },
+      {
+        "tokenizer": "mistral-7b",
+        "format": "json-pretty",
+        "dataset": "event-logs",
+        "tokenCount": 234311
+      },
+      {
+        "tokenizer": "qwen-2.5",
+        "format": "json-pretty",
+        "dataset": "event-logs",
+        "tokenCount": 208769
+      },
+      {
+        "tokenizer": "gemma-2",
+        "format": "json-pretty",
+        "dataset": "event-logs",
+        "tokenCount": 227804
+      },
+      {
+        "tokenizer": "phi-3",
+        "format": "json-pretty",
+        "dataset": "event-logs",
+        "tokenCount": 234790
+      },
+      {
+        "tokenizer": "gpt-o200k",
+        "format": "json-compact",
+        "dataset": "event-logs",
+        "tokenCount": 128480
+      },
+      {
+        "tokenizer": "claude-api",
+        "format": "json-compact",
+        "dataset": "event-logs",
+        "tokenCount": 135662
+      },
+      {
+        "tokenizer": "llama-3.1",
+        "format": "json-compact",
+        "dataset": "event-logs",
+        "tokenCount": 124108
+      },
+      {
+        "tokenizer": "mistral-7b",
+        "format": "json-compact",
+        "dataset": "event-logs",
+        "tokenCount": 165208
+      },
+      {
+        "tokenizer": "qwen-2.5",
+        "format": "json-compact",
+        "dataset": "event-logs",
+        "tokenCount": 154107
+      },
+      {
+        "tokenizer": "gemma-2",
+        "format": "json-compact",
+        "dataset": "event-logs",
+        "tokenCount": 157812
+      },
+      {
+        "tokenizer": "phi-3",
+        "format": "json-compact",
+        "dataset": "event-logs",
+        "tokenCount": 164799
+      },
+      {
+        "tokenizer": "gpt-o200k",
+        "format": "toon",
+        "dataset": "event-logs",
+        "tokenCount": 154032
+      },
+      {
+        "tokenizer": "claude-api",
+        "format": "toon",
+        "dataset": "event-logs",
+        "tokenCount": 162103
+      },
+      {
+        "tokenizer": "llama-3.1",
+        "format": "toon",
+        "dataset": "event-logs",
+        "tokenCount": 151661
+      },
+      {
+        "tokenizer": "mistral-7b",
+        "format": "toon",
+        "dataset": "event-logs",
+        "tokenCount": 192538
+      },
+      {
+        "tokenizer": "qwen-2.5",
+        "format": "toon",
+        "dataset": "event-logs",
+        "tokenCount": 181662
+      },
+      {
+        "tokenizer": "gemma-2",
+        "format": "toon",
+        "dataset": "event-logs",
+        "tokenCount": 186031
+      },
+      {
+        "tokenizer": "phi-3",
+        "format": "toon",
+        "dataset": "event-logs",
+        "tokenCount": 195392
+      },
+      {
+        "tokenizer": "gpt-o200k",
+        "format": "yaml",
+        "dataset": "event-logs",
+        "tokenCount": 155346
+      },
+      {
+        "tokenizer": "claude-api",
+        "format": "yaml",
+        "dataset": "event-logs",
+        "tokenCount": 161416
+      },
+      {
+        "tokenizer": "llama-3.1",
+        "format": "yaml",
+        "dataset": "event-logs",
+        "tokenCount": 152975
+      },
+      {
+        "tokenizer": "mistral-7b",
+        "format": "yaml",
+        "dataset": "event-logs",
+        "tokenCount": 191849
+      },
+      {
+        "tokenizer": "qwen-2.5",
+        "format": "yaml",
+        "dataset": "event-logs",
+        "tokenCount": 182974
+      },
+      {
+        "tokenizer": "gemma-2",
+        "format": "yaml",
+        "dataset": "event-logs",
+        "tokenCount": 184712
+      },
+      {
+        "tokenizer": "phi-3",
+        "format": "yaml",
+        "dataset": "event-logs",
+        "tokenCount": 194704
+      },
+      {
+        "tokenizer": "gpt-o200k",
+        "format": "xml",
+        "dataset": "event-logs",
+        "tokenCount": 205796
+      },
+      {
+        "tokenizer": "claude-api",
+        "format": "xml",
+        "dataset": "event-logs",
+        "tokenCount": 231193
+      },
+      {
+        "tokenizer": "llama-3.1",
+        "format": "xml",
+        "dataset": "event-logs",
+        "tokenCount": 199425
+      },
+      {
+        "tokenizer": "mistral-7b",
+        "format": "xml",
+        "dataset": "event-logs",
+        "tokenCount": 260739
+      },
+      {
+        "tokenizer": "qwen-2.5",
+        "format": "xml",
+        "dataset": "event-logs",
+        "tokenCount": 229424
+      },
+      {
+        "tokenizer": "gemma-2",
+        "format": "xml",
+        "dataset": "event-logs",
+        "tokenCount": 252232
+      },
+      {
+        "tokenizer": "phi-3",
+        "format": "xml",
+        "dataset": "event-logs",
+        "tokenCount": 262106
+      }
+    ],
+    "bootstrap": [
+      {
+        "tokenizer": "gpt-o200k",
+        "format": "json-pretty",
+        "dataset": "event-logs",
+        "mean": 90543,
+        "std": 845,
+        "ci95Low": 90241,
+        "ci95High": 90846,
+        "runs": 30
+      },
+      {
+        "tokenizer": "claude-api",
+        "format": "json-pretty",
+        "dataset": "event-logs",
+        "mean": 102196,
+        "std": 973,
+        "ci95Low": 101848,
+        "ci95High": 102544,
+        "runs": 30
+      },
+      {
+        "tokenizer": "llama-3.1",
+        "format": "json-pretty",
+        "dataset": "event-logs",
+        "mean": 89480,
+        "std": 855,
+        "ci95Low": 89174,
+        "ci95High": 89786,
+        "runs": 30
+      },
+      {
+        "tokenizer": "mistral-7b",
+        "format": "json-pretty",
+        "dataset": "event-logs",
+        "mean": 117192,
+        "std": 1168,
+        "ci95Low": 116774,
+        "ci95High": 117610,
+        "runs": 30
+      },
+      {
+        "tokenizer": "qwen-2.5",
+        "format": "json-pretty",
+        "dataset": "event-logs",
+        "mean": 104310,
+        "std": 893,
+        "ci95Low": 103990,
+        "ci95High": 104629,
+        "runs": 30
+      },
+      {
+        "tokenizer": "gemma-2",
+        "format": "json-pretty",
+        "dataset": "event-logs",
+        "mean": 113639,
+        "std": 958,
+        "ci95Low": 113296,
+        "ci95High": 113982,
+        "runs": 30
+      },
+      {
+        "tokenizer": "phi-3",
+        "format": "json-pretty",
+        "dataset": "event-logs",
+        "mean": 117302,
+        "std": 1002,
+        "ci95Low": 116944,
+        "ci95High": 117661,
+        "runs": 30
+      },
+      {
+        "tokenizer": "gpt-o200k",
+        "format": "json-compact",
+        "dataset": "event-logs",
+        "mean": 64233,
+        "std": 698,
+        "ci95Low": 63983,
+        "ci95High": 64483,
+        "runs": 30
+      },
+      {
+        "tokenizer": "claude-api",
+        "format": "json-compact",
+        "dataset": "event-logs",
+        "mean": 67790,
+        "std": 778,
+        "ci95Low": 67511,
+        "ci95High": 68068,
+        "runs": 30
+      },
+      {
+        "tokenizer": "llama-3.1",
+        "format": "json-compact",
+        "dataset": "event-logs",
+        "mean": 61825,
+        "std": 830,
+        "ci95Low": 61528,
+        "ci95High": 62122,
+        "runs": 30
+      },
+      {
+        "tokenizer": "mistral-7b",
+        "format": "json-compact",
+        "dataset": "event-logs",
+        "mean": 82412,
+        "std": 740,
+        "ci95Low": 82147,
+        "ci95High": 82677,
+        "runs": 30
+      },
+      {
+        "tokenizer": "qwen-2.5",
+        "format": "json-compact",
+        "dataset": "event-logs",
+        "mean": 77156,
+        "std": 756,
+        "ci95Low": 76885,
+        "ci95High": 77426,
+        "runs": 30
+      },
+      {
+        "tokenizer": "gemma-2",
+        "format": "json-compact",
+        "dataset": "event-logs",
+        "mean": 78687,
+        "std": 871,
+        "ci95Low": 78375,
+        "ci95High": 78999,
+        "runs": 30
+      },
+      {
+        "tokenizer": "phi-3",
+        "format": "json-compact",
+        "dataset": "event-logs",
+        "mean": 82491,
+        "std": 743,
+        "ci95Low": 82225,
+        "ci95High": 82757,
+        "runs": 30
+      },
+      {
+        "tokenizer": "gpt-o200k",
+        "format": "toon",
+        "dataset": "event-logs",
+        "mean": 77081,
+        "std": 726,
+        "ci95Low": 76821,
+        "ci95High": 77340,
+        "runs": 30
+      },
+      {
+        "tokenizer": "claude-api",
+        "format": "toon",
+        "dataset": "event-logs",
+        "mean": 81174,
+        "std": 814,
+        "ci95Low": 80883,
+        "ci95High": 81466,
+        "runs": 30
+      },
+      {
+        "tokenizer": "llama-3.1",
+        "format": "toon",
+        "dataset": "event-logs",
+        "mean": 75809,
+        "std": 751,
+        "ci95Low": 75540,
+        "ci95High": 76078,
+        "runs": 30
+      },
+      {
+        "tokenizer": "mistral-7b",
+        "format": "toon",
+        "dataset": "event-logs",
+        "mean": 96429,
+        "std": 897,
+        "ci95Low": 96108,
+        "ci95High": 96749,
+        "runs": 30
+      },
+      {
+        "tokenizer": "qwen-2.5",
+        "format": "toon",
+        "dataset": "event-logs",
+        "mean": 90871,
+        "std": 794,
+        "ci95Low": 90587,
+        "ci95High": 91156,
+        "runs": 30
+      },
+      {
+        "tokenizer": "gemma-2",
+        "format": "toon",
+        "dataset": "event-logs",
+        "mean": 93016,
+        "std": 742,
+        "ci95Low": 92751,
+        "ci95High": 93282,
+        "runs": 30
+      },
+      {
+        "tokenizer": "phi-3",
+        "format": "toon",
+        "dataset": "event-logs",
+        "mean": 97761,
+        "std": 798,
+        "ci95Low": 97476,
+        "ci95High": 98047,
+        "runs": 30
+      },
+      {
+        "tokenizer": "gpt-o200k",
+        "format": "yaml",
+        "dataset": "event-logs",
+        "mean": 63241,
+        "std": 1064,
+        "ci95Low": 62860,
+        "ci95High": 63621,
+        "runs": 30
+      },
+      {
+        "tokenizer": "claude-api",
+        "format": "yaml",
+        "dataset": "event-logs",
+        "mean": 65630,
+        "std": 972,
+        "ci95Low": 65282,
+        "ci95High": 65978,
+        "runs": 30
+      },
+      {
+        "tokenizer": "llama-3.1",
+        "format": "yaml",
+        "dataset": "event-logs",
+        "mean": 62147,
+        "std": 648,
+        "ci95Low": 61915,
+        "ci95High": 62379,
+        "runs": 30
+      },
+      {
+        "tokenizer": "mistral-7b",
+        "format": "yaml",
+        "dataset": "event-logs",
+        "mean": 78730,
+        "std": 1110,
+        "ci95Low": 78333,
+        "ci95High": 79128,
+        "runs": 30
+      },
+      {
+        "tokenizer": "qwen-2.5",
+        "format": "yaml",
+        "dataset": "event-logs",
+        "mean": 74828,
+        "std": 1043,
+        "ci95Low": 74455,
+        "ci95High": 75202,
+        "runs": 30
+      },
+      {
+        "tokenizer": "gemma-2",
+        "format": "yaml",
+        "dataset": "event-logs",
+        "mean": 75396,
+        "std": 952,
+        "ci95Low": 75055,
+        "ci95High": 75737,
+        "runs": 30
+      },
+      {
+        "tokenizer": "phi-3",
+        "format": "yaml",
+        "dataset": "event-logs",
+        "mean": 79193,
+        "std": 874,
+        "ci95Low": 78881,
+        "ci95High": 79506,
+        "runs": 30
+      },
+      {
+        "tokenizer": "gpt-o200k",
+        "format": "xml",
+        "dataset": "event-logs",
+        "mean": 102809,
+        "std": 755,
+        "ci95Low": 102539,
+        "ci95High": 103079,
+        "runs": 30
+      },
+      {
+        "tokenizer": "claude-api",
+        "format": "xml",
+        "dataset": "event-logs",
+        "mean": 115676,
+        "std": 1144,
+        "ci95Low": 115267,
+        "ci95High": 116085,
+        "runs": 30
+      },
+      {
+        "tokenizer": "llama-3.1",
+        "format": "xml",
+        "dataset": "event-logs",
+        "mean": 99752,
+        "std": 1044,
+        "ci95Low": 99378,
+        "ci95High": 100126,
+        "runs": 30
+      },
+      {
+        "tokenizer": "mistral-7b",
+        "format": "xml",
+        "dataset": "event-logs",
+        "mean": 130785,
+        "std": 768,
+        "ci95Low": 130510,
+        "ci95High": 131060,
+        "runs": 30
+      },
+      {
+        "tokenizer": "qwen-2.5",
+        "format": "xml",
+        "dataset": "event-logs",
+        "mean": 114815,
+        "std": 857,
+        "ci95Low": 114508,
+        "ci95High": 115122,
+        "runs": 30
+      },
+      {
+        "tokenizer": "gemma-2",
+        "format": "xml",
+        "dataset": "event-logs",
+        "mean": 126208,
+        "std": 1091,
+        "ci95Low": 125818,
+        "ci95High": 126598,
+        "runs": 30
+      },
+      {
+        "tokenizer": "phi-3",
+        "format": "xml",
+        "dataset": "event-logs",
+        "mean": 131199,
+        "std": 1093,
+        "ci95Low": 130807,
+        "ci95High": 131590,
+        "runs": 30
+      }
+    ]
+  },
+  {
+    "dataset": "nested-config",
+    "results": [
+      {
+        "tokenizer": "gpt-o200k",
+        "format": "json-pretty",
+        "dataset": "nested-config",
+        "tokenCount": 905
+      },
+      {
+        "tokenizer": "claude-api",
+        "format": "json-pretty",
+        "dataset": "nested-config",
+        "tokenCount": 1131
+      },
+      {
+        "tokenizer": "llama-3.1",
+        "format": "json-pretty",
+        "dataset": "nested-config",
+        "tokenCount": 914
+      },
+      {
+        "tokenizer": "mistral-7b",
+        "format": "json-pretty",
+        "dataset": "nested-config",
+        "tokenCount": 1197
+      },
+      {
+        "tokenizer": "qwen-2.5",
+        "format": "json-pretty",
+        "dataset": "nested-config",
+        "tokenCount": 960
+      },
+      {
+        "tokenizer": "gemma-2",
+        "format": "json-pretty",
+        "dataset": "nested-config",
+        "tokenCount": 1117
+      },
+      {
+        "tokenizer": "phi-3",
+        "format": "json-pretty",
+        "dataset": "nested-config",
+        "tokenCount": 1205
+      },
+      {
+        "tokenizer": "gpt-o200k",
+        "format": "json-compact",
+        "dataset": "nested-config",
+        "tokenCount": 552
+      },
+      {
+        "tokenizer": "claude-api",
+        "format": "json-compact",
+        "dataset": "nested-config",
+        "tokenCount": 674
+      },
+      {
+        "tokenizer": "llama-3.1",
+        "format": "json-compact",
+        "dataset": "nested-config",
+        "tokenCount": 551
+      },
+      {
+        "tokenizer": "mistral-7b",
+        "format": "json-compact",
+        "dataset": "nested-config",
+        "tokenCount": 739
+      },
+      {
+        "tokenizer": "qwen-2.5",
+        "format": "json-compact",
+        "dataset": "nested-config",
+        "tokenCount": 597
+      },
+      {
+        "tokenizer": "gemma-2",
+        "format": "json-compact",
+        "dataset": "nested-config",
+        "tokenCount": 619
+      },
+      {
+        "tokenizer": "phi-3",
+        "format": "json-compact",
+        "dataset": "nested-config",
+        "tokenCount": 728
+      },
+      {
+        "tokenizer": "gpt-o200k",
+        "format": "toon",
+        "dataset": "nested-config",
+        "tokenCount": 620
+      },
+      {
+        "tokenizer": "claude-api",
+        "format": "toon",
+        "dataset": "nested-config",
+        "tokenCount": 736
+      },
+      {
+        "tokenizer": "llama-3.1",
+        "format": "toon",
+        "dataset": "nested-config",
+        "tokenCount": 628
+      },
+      {
+        "tokenizer": "mistral-7b",
+        "format": "toon",
+        "dataset": "nested-config",
+        "tokenCount": 786
+      },
+      {
+        "tokenizer": "qwen-2.5",
+        "format": "toon",
+        "dataset": "nested-config",
+        "tokenCount": 674
+      },
+      {
+        "tokenizer": "gemma-2",
+        "format": "toon",
+        "dataset": "nested-config",
+        "tokenCount": 721
+      },
+      {
+        "tokenizer": "phi-3",
+        "format": "toon",
+        "dataset": "nested-config",
+        "tokenCount": 790
+      },
+      {
+        "tokenizer": "gpt-o200k",
+        "format": "yaml",
+        "dataset": "nested-config",
+        "tokenCount": 662
+      },
+      {
+        "tokenizer": "claude-api",
+        "format": "yaml",
+        "dataset": "nested-config",
+        "tokenCount": 786
+      },
+      {
+        "tokenizer": "llama-3.1",
+        "format": "yaml",
+        "dataset": "nested-config",
+        "tokenCount": 673
+      },
+      {
+        "tokenizer": "mistral-7b",
+        "format": "yaml",
+        "dataset": "nested-config",
+        "tokenCount": 833
+      },
+      {
+        "tokenizer": "qwen-2.5",
+        "format": "yaml",
+        "dataset": "nested-config",
+        "tokenCount": 719
+      },
+      {
+        "tokenizer": "gemma-2",
+        "format": "yaml",
+        "dataset": "nested-config",
+        "tokenCount": 772
+      },
+      {
+        "tokenizer": "phi-3",
+        "format": "yaml",
+        "dataset": "nested-config",
+        "tokenCount": 835
+      },
+      {
+        "tokenizer": "gpt-o200k",
+        "format": "xml",
+        "dataset": "nested-config",
+        "tokenCount": 997
+      },
+      {
+        "tokenizer": "claude-api",
+        "format": "xml",
+        "dataset": "nested-config",
+        "tokenCount": 1206
+      },
+      {
+        "tokenizer": "llama-3.1",
+        "format": "xml",
+        "dataset": "nested-config",
+        "tokenCount": 996
+      },
+      {
+        "tokenizer": "mistral-7b",
+        "format": "xml",
+        "dataset": "nested-config",
+        "tokenCount": 1309
+      },
+      {
+        "tokenizer": "qwen-2.5",
+        "format": "xml",
+        "dataset": "nested-config",
+        "tokenCount": 1042
+      },
+      {
+        "tokenizer": "gemma-2",
+        "format": "xml",
+        "dataset": "nested-config",
+        "tokenCount": 1178
+      },
+      {
+        "tokenizer": "phi-3",
+        "format": "xml",
+        "dataset": "nested-config",
+        "tokenCount": 1320
+      }
+    ],
+    "bootstrap": []
+  },
+  {
+    "dataset": "huggingface-datasets",
+    "results": [
+      {
+        "tokenizer": "gpt-o200k",
+        "format": "json-pretty",
+        "dataset": "huggingface-datasets",
+        "tokenCount": 72190
+      },
+      {
+        "tokenizer": "claude-api",
+        "format": "json-pretty",
+        "dataset": "huggingface-datasets",
+        "tokenCount": 88930
+      },
+      {
+        "tokenizer": "llama-3.1",
+        "format": "json-pretty",
+        "dataset": "huggingface-datasets",
+        "tokenCount": 72543
+      },
+      {
+        "tokenizer": "mistral-7b",
+        "format": "json-pretty",
+        "dataset": "huggingface-datasets",
+        "tokenCount": 94278
+      },
+      {
+        "tokenizer": "qwen-2.5",
+        "format": "json-pretty",
+        "dataset": "huggingface-datasets",
+        "tokenCount": 78212
+      },
+      {
+        "tokenizer": "gemma-2",
+        "format": "json-pretty",
+        "dataset": "huggingface-datasets",
+        "tokenCount": 89116
+      },
+      {
+        "tokenizer": "phi-3",
+        "format": "json-pretty",
+        "dataset": "huggingface-datasets",
+        "tokenCount": 94909
+      },
+      {
+        "tokenizer": "gpt-o200k",
+        "format": "json-compact",
+        "dataset": "huggingface-datasets",
+        "tokenCount": 56046
+      },
+      {
+        "tokenizer": "claude-api",
+        "format": "json-compact",
+        "dataset": "huggingface-datasets",
+        "tokenCount": 65216
+      },
+      {
+        "tokenizer": "llama-3.1",
+        "format": "json-compact",
+        "dataset": "huggingface-datasets",
+        "tokenCount": 56198
+      },
+      {
+        "tokenizer": "mistral-7b",
+        "format": "json-compact",
+        "dataset": "huggingface-datasets",
+        "tokenCount": 70668
+      },
+      {
+        "tokenizer": "qwen-2.5",
+        "format": "json-compact",
+        "dataset": "huggingface-datasets",
+        "tokenCount": 61867
+      },
+      {
+        "tokenizer": "gemma-2",
+        "format": "json-compact",
+        "dataset": "huggingface-datasets",
+        "tokenCount": 65407
+      },
+      {
+        "tokenizer": "phi-3",
+        "format": "json-compact",
+        "dataset": "huggingface-datasets",
+        "tokenCount": 71200
+      },
+      {
+        "tokenizer": "gpt-o200k",
+        "format": "toon",
+        "dataset": "huggingface-datasets",
+        "tokenCount": 58072
+      },
+      {
+        "tokenizer": "claude-api",
+        "format": "toon",
+        "dataset": "huggingface-datasets",
+        "tokenCount": 67678
+      },
+      {
+        "tokenizer": "llama-3.1",
+        "format": "toon",
+        "dataset": "huggingface-datasets",
+        "tokenCount": 58443
+      },
+      {
+        "tokenizer": "mistral-7b",
+        "format": "toon",
+        "dataset": "huggingface-datasets",
+        "tokenCount": 72978
+      },
+      {
+        "tokenizer": "qwen-2.5",
+        "format": "toon",
+        "dataset": "huggingface-datasets",
+        "tokenCount": 64211
+      },
+      {
+        "tokenizer": "gemma-2",
+        "format": "toon",
+        "dataset": "huggingface-datasets",
+        "tokenCount": 67977
+      },
+      {
+        "tokenizer": "phi-3",
+        "format": "toon",
+        "dataset": "huggingface-datasets",
+        "tokenCount": 73835
+      },
+      {
+        "tokenizer": "gpt-o200k",
+        "format": "yaml",
+        "dataset": "huggingface-datasets",
+        "tokenCount": 70030
+      },
+      {
+        "tokenizer": "claude-api",
+        "format": "yaml",
+        "dataset": "huggingface-datasets",
+        "tokenCount": 78225
+      },
+      {
+        "tokenizer": "llama-3.1",
+        "format": "yaml",
+        "dataset": "huggingface-datasets",
+        "tokenCount": 70544
+      },
+      {
+        "tokenizer": "mistral-7b",
+        "format": "yaml",
+        "dataset": "huggingface-datasets",
+        "tokenCount": 84697
+      },
+      {
+        "tokenizer": "qwen-2.5",
+        "format": "yaml",
+        "dataset": "huggingface-datasets",
+        "tokenCount": 76237
+      },
+      {
+        "tokenizer": "gemma-2",
+        "format": "yaml",
+        "dataset": "huggingface-datasets",
+        "tokenCount": 78625
+      },
+      {
+        "tokenizer": "phi-3",
+        "format": "yaml",
+        "dataset": "huggingface-datasets",
+        "tokenCount": 85432
+      },
+      {
+        "tokenizer": "gpt-o200k",
+        "format": "xml",
+        "dataset": "huggingface-datasets",
+        "tokenCount": 96064
+      },
+      {
+        "tokenizer": "claude-api",
+        "format": "xml",
+        "dataset": "huggingface-datasets",
+        "tokenCount": 111840
+      },
+      {
+        "tokenizer": "llama-3.1",
+        "format": "xml",
+        "dataset": "huggingface-datasets",
+        "tokenCount": 96239
+      },
+      {
+        "tokenizer": "mistral-7b",
+        "format": "xml",
+        "dataset": "huggingface-datasets",
+        "tokenCount": 118360
+      },
+      {
+        "tokenizer": "qwen-2.5",
+        "format": "xml",
+        "dataset": "huggingface-datasets",
+        "tokenCount": 101912
+      },
+      {
+        "tokenizer": "gemma-2",
+        "format": "xml",
+        "dataset": "huggingface-datasets",
+        "tokenCount": 111646
+      },
+      {
+        "tokenizer": "phi-3",
+        "format": "xml",
+        "dataset": "huggingface-datasets",
+        "tokenCount": 119110
+      }
+    ],
+    "bootstrap": [
+      {
+        "tokenizer": "gpt-o200k",
+        "format": "json-pretty",
+        "dataset": "huggingface-datasets",
+        "mean": 35619,
+        "std": 12225,
+        "ci95Low": 31245,
+        "ci95High": 39994,
+        "runs": 30
+      },
+      {
+        "tokenizer": "claude-api",
+        "format": "json-pretty",
+        "dataset": "huggingface-datasets",
+        "mean": 40730,
+        "std": 13615,
+        "ci95Low": 35858,
+        "ci95High": 45602,
+        "runs": 30
+      },
+      {
+        "tokenizer": "llama-3.1",
+        "format": "json-pretty",
+        "dataset": "huggingface-datasets",
+        "mean": 34479,
+        "std": 10265,
+        "ci95Low": 30806,
+        "ci95High": 38152,
+        "runs": 30
+      },
+      {
+        "tokenizer": "mistral-7b",
+        "format": "json-pretty",
+        "dataset": "huggingface-datasets",
+        "mean": 51402,
+        "std": 16300,
+        "ci95Low": 45569,
+        "ci95High": 57235,
+        "runs": 30
+      },
+      {
+        "tokenizer": "qwen-2.5",
+        "format": "json-pretty",
+        "dataset": "huggingface-datasets",
+        "mean": 38854,
+        "std": 11239,
+        "ci95Low": 34832,
+        "ci95High": 42876,
+        "runs": 30
+      },
+      {
+        "tokenizer": "gemma-2",
+        "format": "json-pretty",
+        "dataset": "huggingface-datasets",
+        "mean": 44814,
+        "std": 13053,
+        "ci95Low": 40143,
+        "ci95High": 49485,
+        "runs": 30
+      },
+      {
+        "tokenizer": "phi-3",
+        "format": "json-pretty",
+        "dataset": "huggingface-datasets",
+        "mean": 42766,
+        "std": 12134,
+        "ci95Low": 38424,
+        "ci95High": 47108,
+        "runs": 30
+      },
+      {
+        "tokenizer": "gpt-o200k",
+        "format": "json-compact",
+        "dataset": "huggingface-datasets",
+        "mean": 28937,
+        "std": 8693,
+        "ci95Low": 25826,
+        "ci95High": 32048,
+        "runs": 30
+      },
+      {
+        "tokenizer": "claude-api",
+        "format": "json-compact",
+        "dataset": "huggingface-datasets",
+        "mean": 33957,
+        "std": 8650,
+        "ci95Low": 30862,
+        "ci95High": 37052,
+        "runs": 30
+      },
+      {
+        "tokenizer": "llama-3.1",
+        "format": "json-compact",
+        "dataset": "huggingface-datasets",
+        "mean": 26662,
+        "std": 7204,
+        "ci95Low": 24084,
+        "ci95High": 29240,
+        "runs": 30
+      },
+      {
+        "tokenizer": "mistral-7b",
+        "format": "json-compact",
+        "dataset": "huggingface-datasets",
+        "mean": 36169,
+        "std": 9372,
+        "ci95Low": 32815,
+        "ci95High": 39522,
+        "runs": 30
+      },
+      {
+        "tokenizer": "qwen-2.5",
+        "format": "json-compact",
+        "dataset": "huggingface-datasets",
+        "mean": 31648,
+        "std": 6998,
+        "ci95Low": 29144,
+        "ci95High": 34152,
+        "runs": 30
+      },
+      {
+        "tokenizer": "gemma-2",
+        "format": "json-compact",
+        "dataset": "huggingface-datasets",
+        "mean": 32670,
+        "std": 8974,
+        "ci95Low": 29459,
+        "ci95High": 35882,
+        "runs": 30
+      },
+      {
+        "tokenizer": "phi-3",
+        "format": "json-compact",
+        "dataset": "huggingface-datasets",
+        "mean": 34133,
+        "std": 8580,
+        "ci95Low": 31063,
+        "ci95High": 37204,
+        "runs": 30
+      },
+      {
+        "tokenizer": "gpt-o200k",
+        "format": "toon",
+        "dataset": "huggingface-datasets",
+        "mean": 29147,
+        "std": 9072,
+        "ci95Low": 25900,
+        "ci95High": 32393,
+        "runs": 30
+      },
+      {
+        "tokenizer": "claude-api",
+        "format": "toon",
+        "dataset": "huggingface-datasets",
+        "mean": 35392,
+        "std": 8137,
+        "ci95Low": 32480,
+        "ci95High": 38304,
+        "runs": 30
+      },
+      {
+        "tokenizer": "llama-3.1",
+        "format": "toon",
+        "dataset": "huggingface-datasets",
+        "mean": 28165,
+        "std": 7721,
+        "ci95Low": 25402,
+        "ci95High": 30928,
+        "runs": 30
+      },
+      {
+        "tokenizer": "mistral-7b",
+        "format": "toon",
+        "dataset": "huggingface-datasets",
+        "mean": 33461,
+        "std": 9621,
+        "ci95Low": 30019,
+        "ci95High": 36904,
+        "runs": 30
+      },
+      {
+        "tokenizer": "qwen-2.5",
+        "format": "toon",
+        "dataset": "huggingface-datasets",
+        "mean": 33635,
+        "std": 9383,
+        "ci95Low": 30277,
+        "ci95High": 36993,
+        "runs": 30
+      },
+      {
+        "tokenizer": "gemma-2",
+        "format": "toon",
+        "dataset": "huggingface-datasets",
+        "mean": 33288,
+        "std": 6870,
+        "ci95Low": 30829,
+        "ci95High": 35746,
+        "runs": 30
+      },
+      {
+        "tokenizer": "phi-3",
+        "format": "toon",
+        "dataset": "huggingface-datasets",
+        "mean": 36121,
+        "std": 8703,
+        "ci95Low": 33007,
+        "ci95High": 39235,
+        "runs": 30
+      },
+      {
+        "tokenizer": "gpt-o200k",
+        "format": "yaml",
+        "dataset": "huggingface-datasets",
+        "mean": 27637,
+        "std": 8041,
+        "ci95Low": 24759,
+        "ci95High": 30514,
+        "runs": 30
+      },
+      {
+        "tokenizer": "claude-api",
+        "format": "yaml",
+        "dataset": "huggingface-datasets",
+        "mean": 29335,
+        "std": 7937,
+        "ci95Low": 26495,
+        "ci95High": 32175,
+        "runs": 30
+      },
+      {
+        "tokenizer": "llama-3.1",
+        "format": "yaml",
+        "dataset": "huggingface-datasets",
+        "mean": 29524,
+        "std": 9673,
+        "ci95Low": 26062,
+        "ci95High": 32985,
+        "runs": 30
+      },
+      {
+        "tokenizer": "mistral-7b",
+        "format": "yaml",
+        "dataset": "huggingface-datasets",
+        "mean": 35455,
+        "std": 7763,
+        "ci95Low": 32677,
+        "ci95High": 38233,
+        "runs": 30
+      },
+      {
+        "tokenizer": "qwen-2.5",
+        "format": "yaml",
+        "dataset": "huggingface-datasets",
+        "mean": 31899,
+        "std": 9363,
+        "ci95Low": 28548,
+        "ci95High": 35250,
+        "runs": 30
+      },
+      {
+        "tokenizer": "gemma-2",
+        "format": "yaml",
+        "dataset": "huggingface-datasets",
+        "mean": 30503,
+        "std": 8038,
+        "ci95Low": 27627,
+        "ci95High": 33380,
+        "runs": 30
+      },
+      {
+        "tokenizer": "phi-3",
+        "format": "yaml",
+        "dataset": "huggingface-datasets",
+        "mean": 33429,
+        "std": 8098,
+        "ci95Low": 30531,
+        "ci95High": 36327,
+        "runs": 30
+      },
+      {
+        "tokenizer": "gpt-o200k",
+        "format": "xml",
+        "dataset": "huggingface-datasets",
+        "mean": 50743,
+        "std": 19167,
+        "ci95Low": 43884,
+        "ci95High": 57602,
+        "runs": 30
+      },
+      {
+        "tokenizer": "claude-api",
+        "format": "xml",
+        "dataset": "huggingface-datasets",
+        "mean": 55936,
+        "std": 23408,
+        "ci95Low": 47559,
+        "ci95High": 64312,
+        "runs": 30
+      },
+      {
+        "tokenizer": "llama-3.1",
+        "format": "xml",
+        "dataset": "huggingface-datasets",
+        "mean": 45126,
+        "std": 14006,
+        "ci95Low": 40115,
+        "ci95High": 50138,
+        "runs": 30
+      },
+      {
+        "tokenizer": "mistral-7b",
+        "format": "xml",
+        "dataset": "huggingface-datasets",
+        "mean": 59222,
+        "std": 23501,
+        "ci95Low": 50812,
+        "ci95High": 67631,
+        "runs": 30
+      },
+      {
+        "tokenizer": "qwen-2.5",
+        "format": "xml",
+        "dataset": "huggingface-datasets",
+        "mean": 44560,
+        "std": 12821,
+        "ci95Low": 39972,
+        "ci95High": 49148,
+        "runs": 30
+      },
+      {
+        "tokenizer": "gemma-2",
+        "format": "xml",
+        "dataset": "huggingface-datasets",
+        "mean": 55730,
+        "std": 24587,
+        "ci95Low": 46932,
+        "ci95High": 64528,
+        "runs": 30
+      },
+      {
+        "tokenizer": "phi-3",
+        "format": "xml",
+        "dataset": "huggingface-datasets",
+        "mean": 62403,
+        "std": 20090,
+        "ci95Low": 55214,
+        "ci95High": 69592,
+        "runs": 30
+      }
+    ]
+  },
+  {
+    "dataset": "npm-packages",
+    "results": [
+      {
+        "tokenizer": "gpt-o200k",
+        "format": "json-pretty",
+        "dataset": "npm-packages",
+        "tokenCount": 44622
+      },
+      {
+        "tokenizer": "claude-api",
+        "format": "json-pretty",
+        "dataset": "npm-packages",
+        "tokenCount": 53661
+      },
+      {
+        "tokenizer": "llama-3.1",
+        "format": "json-pretty",
+        "dataset": "npm-packages",
+        "tokenCount": 44591
+      },
+      {
+        "tokenizer": "mistral-7b",
+        "format": "json-pretty",
+        "dataset": "npm-packages",
+        "tokenCount": 59869
+      },
+      {
+        "tokenizer": "qwen-2.5",
+        "format": "json-pretty",
+        "dataset": "npm-packages",
+        "tokenCount": 48891
+      },
+      {
+        "tokenizer": "gemma-2",
+        "format": "json-pretty",
+        "dataset": "npm-packages",
+        "tokenCount": 56623
+      },
+      {
+        "tokenizer": "phi-3",
+        "format": "json-pretty",
+        "dataset": "npm-packages",
+        "tokenCount": 59960
+      },
+      {
+        "tokenizer": "gpt-o200k",
+        "format": "json-compact",
+        "dataset": "npm-packages",
+        "tokenCount": 29681
+      },
+      {
+        "tokenizer": "claude-api",
+        "format": "json-compact",
+        "dataset": "npm-packages",
+        "tokenCount": 34560
+      },
+      {
+        "tokenizer": "llama-3.1",
+        "format": "json-compact",
+        "dataset": "npm-packages",
+        "tokenCount": 29316
+      },
+      {
+        "tokenizer": "mistral-7b",
+        "format": "json-compact",
+        "dataset": "npm-packages",
+        "tokenCount": 40668
+      },
+      {
+        "tokenizer": "qwen-2.5",
+        "format": "json-compact",
+        "dataset": "npm-packages",
+        "tokenCount": 33616
+      },
+      {
+        "tokenizer": "gemma-2",
+        "format": "json-compact",
+        "dataset": "npm-packages",
+        "tokenCount": 36202
+      },
+      {
+        "tokenizer": "phi-3",
+        "format": "json-compact",
+        "dataset": "npm-packages",
+        "tokenCount": 40027
+      },
+      {
+        "tokenizer": "gpt-o200k",
+        "format": "toon",
+        "dataset": "npm-packages",
+        "tokenCount": 33557
+      },
+      {
+        "tokenizer": "claude-api",
+        "format": "toon",
+        "dataset": "npm-packages",
+        "tokenCount": 38917
+      },
+      {
+        "tokenizer": "llama-3.1",
+        "format": "toon",
+        "dataset": "npm-packages",
+        "tokenCount": 33515
+      },
+      {
+        "tokenizer": "mistral-7b",
+        "format": "toon",
+        "dataset": "npm-packages",
+        "tokenCount": 44102
+      },
+      {
+        "tokenizer": "qwen-2.5",
+        "format": "toon",
+        "dataset": "npm-packages",
+        "tokenCount": 37827
+      },
+      {
+        "tokenizer": "gemma-2",
+        "format": "toon",
+        "dataset": "npm-packages",
+        "tokenCount": 41836
+      },
+      {
+        "tokenizer": "phi-3",
+        "format": "toon",
+        "dataset": "npm-packages",
+        "tokenCount": 44254
+      },
+      {
+        "tokenizer": "gpt-o200k",
+        "format": "yaml",
+        "dataset": "npm-packages",
+        "tokenCount": 34950
+      },
+      {
+        "tokenizer": "claude-api",
+        "format": "yaml",
+        "dataset": "npm-packages",
+        "tokenCount": 39829
+      },
+      {
+        "tokenizer": "llama-3.1",
+        "format": "yaml",
+        "dataset": "npm-packages",
+        "tokenCount": 34934
+      },
+      {
+        "tokenizer": "mistral-7b",
+        "format": "yaml",
+        "dataset": "npm-packages",
+        "tokenCount": 45140
+      },
+      {
+        "tokenizer": "qwen-2.5",
+        "format": "yaml",
+        "dataset": "npm-packages",
+        "tokenCount": 39237
+      },
+      {
+        "tokenizer": "gemma-2",
+        "format": "yaml",
+        "dataset": "npm-packages",
+        "tokenCount": 42878
+      },
+      {
+        "tokenizer": "phi-3",
+        "format": "yaml",
+        "dataset": "npm-packages",
+        "tokenCount": 45249
+      },
+      {
+        "tokenizer": "gpt-o200k",
+        "format": "xml",
+        "dataset": "npm-packages",
+        "tokenCount": 51199
+      },
+      {
+        "tokenizer": "claude-api",
+        "format": "xml",
+        "dataset": "npm-packages",
+        "tokenCount": 60950
+      },
+      {
+        "tokenizer": "llama-3.1",
+        "format": "xml",
+        "dataset": "npm-packages",
+        "tokenCount": 51017
+      },
+      {
+        "tokenizer": "mistral-7b",
+        "format": "xml",
+        "dataset": "npm-packages",
+        "tokenCount": 68922
+      },
+      {
+        "tokenizer": "qwen-2.5",
+        "format": "xml",
+        "dataset": "npm-packages",
+        "tokenCount": 55315
+      },
+      {
+        "tokenizer": "gemma-2",
+        "format": "xml",
+        "dataset": "npm-packages",
+        "tokenCount": 63097
+      },
+      {
+        "tokenizer": "phi-3",
+        "format": "xml",
+        "dataset": "npm-packages",
+        "tokenCount": 69749
+      }
+    ],
+    "bootstrap": [
+      {
+        "tokenizer": "gpt-o200k",
+        "format": "json-pretty",
+        "dataset": "npm-packages",
+        "mean": 22080,
+        "std": 728,
+        "ci95Low": 21819,
+        "ci95High": 22341,
+        "runs": 30
+      },
+      {
+        "tokenizer": "claude-api",
+        "format": "json-pretty",
+        "dataset": "npm-packages",
+        "mean": 27192,
+        "std": 929,
+        "ci95Low": 26860,
+        "ci95High": 27525,
+        "runs": 30
+      },
+      {
+        "tokenizer": "llama-3.1",
+        "format": "json-pretty",
+        "dataset": "npm-packages",
+        "mean": 22128,
+        "std": 733,
+        "ci95Low": 21866,
+        "ci95High": 22391,
+        "runs": 30
+      },
+      {
+        "tokenizer": "mistral-7b",
+        "format": "json-pretty",
+        "dataset": "npm-packages",
+        "mean": 29958,
+        "std": 596,
+        "ci95Low": 29745,
+        "ci95High": 30172,
+        "runs": 30
+      },
+      {
+        "tokenizer": "qwen-2.5",
+        "format": "json-pretty",
+        "dataset": "npm-packages",
+        "mean": 24543,
+        "std": 748,
+        "ci95Low": 24275,
+        "ci95High": 24811,
+        "runs": 30
+      },
+      {
+        "tokenizer": "gemma-2",
+        "format": "json-pretty",
+        "dataset": "npm-packages",
+        "mean": 28152,
+        "std": 1221,
+        "ci95Low": 27716,
+        "ci95High": 28589,
+        "runs": 30
+      },
+      {
+        "tokenizer": "phi-3",
+        "format": "json-pretty",
+        "dataset": "npm-packages",
+        "mean": 30485,
+        "std": 991,
+        "ci95Low": 30130,
+        "ci95High": 30839,
+        "runs": 30
+      },
+      {
+        "tokenizer": "gpt-o200k",
+        "format": "json-compact",
+        "dataset": "npm-packages",
+        "mean": 14914,
+        "std": 447,
+        "ci95Low": 14754,
+        "ci95High": 15074,
+        "runs": 30
+      },
+      {
+        "tokenizer": "claude-api",
+        "format": "json-compact",
+        "dataset": "npm-packages",
+        "mean": 17464,
+        "std": 614,
+        "ci95Low": 17245,
+        "ci95High": 17684,
+        "runs": 30
+      },
+      {
+        "tokenizer": "llama-3.1",
+        "format": "json-compact",
+        "dataset": "npm-packages",
+        "mean": 14585,
+        "std": 414,
+        "ci95Low": 14437,
+        "ci95High": 14733,
+        "runs": 30
+      },
+      {
+        "tokenizer": "mistral-7b",
+        "format": "json-compact",
+        "dataset": "npm-packages",
+        "mean": 20292,
+        "std": 514,
+        "ci95Low": 20108,
+        "ci95High": 20476,
+        "runs": 30
+      },
+      {
+        "tokenizer": "qwen-2.5",
+        "format": "json-compact",
+        "dataset": "npm-packages",
+        "mean": 16826,
+        "std": 590,
+        "ci95Low": 16615,
+        "ci95High": 17038,
+        "runs": 30
+      },
+      {
+        "tokenizer": "gemma-2",
+        "format": "json-compact",
+        "dataset": "npm-packages",
+        "mean": 18149,
+        "std": 529,
+        "ci95Low": 17959,
+        "ci95High": 18338,
+        "runs": 30
+      },
+      {
+        "tokenizer": "phi-3",
+        "format": "json-compact",
+        "dataset": "npm-packages",
+        "mean": 20125,
+        "std": 549,
+        "ci95Low": 19929,
+        "ci95High": 20322,
+        "runs": 30
+      },
+      {
+        "tokenizer": "gpt-o200k",
+        "format": "toon",
+        "dataset": "npm-packages",
+        "mean": 16747,
+        "std": 402,
+        "ci95Low": 16603,
+        "ci95High": 16890,
+        "runs": 30
+      },
+      {
+        "tokenizer": "claude-api",
+        "format": "toon",
+        "dataset": "npm-packages",
+        "mean": 19459,
+        "std": 390,
+        "ci95Low": 19320,
+        "ci95High": 19599,
+        "runs": 30
+      },
+      {
+        "tokenizer": "llama-3.1",
+        "format": "toon",
+        "dataset": "npm-packages",
+        "mean": 16687,
+        "std": 406,
+        "ci95Low": 16542,
+        "ci95High": 16832,
+        "runs": 30
+      },
+      {
+        "tokenizer": "mistral-7b",
+        "format": "toon",
+        "dataset": "npm-packages",
+        "mean": 21979,
+        "std": 456,
+        "ci95Low": 21816,
+        "ci95High": 22142,
+        "runs": 30
+      },
+      {
+        "tokenizer": "qwen-2.5",
+        "format": "toon",
+        "dataset": "npm-packages",
+        "mean": 18866,
+        "std": 328,
+        "ci95Low": 18749,
+        "ci95High": 18984,
+        "runs": 30
+      },
+      {
+        "tokenizer": "gemma-2",
+        "format": "toon",
+        "dataset": "npm-packages",
+        "mean": 20923,
+        "std": 440,
+        "ci95Low": 20766,
+        "ci95High": 21080,
+        "runs": 30
+      },
+      {
+        "tokenizer": "phi-3",
+        "format": "toon",
+        "dataset": "npm-packages",
+        "mean": 22102,
+        "std": 425,
+        "ci95Low": 21950,
+        "ci95High": 22254,
+        "runs": 30
+      },
+      {
+        "tokenizer": "gpt-o200k",
+        "format": "yaml",
+        "dataset": "npm-packages",
+        "mean": 13767,
+        "std": 928,
+        "ci95Low": 13435,
+        "ci95High": 14099,
+        "runs": 30
+      },
+      {
+        "tokenizer": "claude-api",
+        "format": "yaml",
+        "dataset": "npm-packages",
+        "mean": 15966,
+        "std": 939,
+        "ci95Low": 15629,
+        "ci95High": 16302,
+        "runs": 30
+      },
+      {
+        "tokenizer": "llama-3.1",
+        "format": "yaml",
+        "dataset": "npm-packages",
+        "mean": 14101,
+        "std": 862,
+        "ci95Low": 13792,
+        "ci95High": 14409,
+        "runs": 30
+      },
+      {
+        "tokenizer": "mistral-7b",
+        "format": "yaml",
+        "dataset": "npm-packages",
+        "mean": 17913,
+        "std": 1052,
+        "ci95Low": 17536,
+        "ci95High": 18289,
+        "runs": 30
+      },
+      {
+        "tokenizer": "qwen-2.5",
+        "format": "yaml",
+        "dataset": "npm-packages",
+        "mean": 15563,
+        "std": 1124,
+        "ci95Low": 15161,
+        "ci95High": 15965,
+        "runs": 30
+      },
+      {
+        "tokenizer": "gemma-2",
+        "format": "yaml",
+        "dataset": "npm-packages",
+        "mean": 16748,
+        "std": 912,
+        "ci95Low": 16421,
+        "ci95High": 17074,
+        "runs": 30
+      },
+      {
+        "tokenizer": "phi-3",
+        "format": "yaml",
+        "dataset": "npm-packages",
+        "mean": 17632,
+        "std": 974,
+        "ci95Low": 17284,
+        "ci95High": 17981,
+        "runs": 30
+      },
+      {
+        "tokenizer": "gpt-o200k",
+        "format": "xml",
+        "dataset": "npm-packages",
+        "mean": 25608,
+        "std": 870,
+        "ci95Low": 25296,
+        "ci95High": 25919,
+        "runs": 30
+      },
+      {
+        "tokenizer": "claude-api",
+        "format": "xml",
+        "dataset": "npm-packages",
+        "mean": 30465,
+        "std": 924,
+        "ci95Low": 30135,
+        "ci95High": 30796,
+        "runs": 30
+      },
+      {
+        "tokenizer": "llama-3.1",
+        "format": "xml",
+        "dataset": "npm-packages",
+        "mean": 25429,
+        "std": 707,
+        "ci95Low": 25176,
+        "ci95High": 25681,
+        "runs": 30
+      },
+      {
+        "tokenizer": "mistral-7b",
+        "format": "xml",
+        "dataset": "npm-packages",
+        "mean": 34625,
+        "std": 1232,
+        "ci95Low": 34184,
+        "ci95High": 35066,
+        "runs": 30
+      },
+      {
+        "tokenizer": "qwen-2.5",
+        "format": "xml",
+        "dataset": "npm-packages",
+        "mean": 27635,
+        "std": 845,
+        "ci95Low": 27332,
+        "ci95High": 27937,
+        "runs": 30
+      },
+      {
+        "tokenizer": "gemma-2",
+        "format": "xml",
+        "dataset": "npm-packages",
+        "mean": 31616,
+        "std": 1099,
+        "ci95Low": 31223,
+        "ci95High": 32009,
+        "runs": 30
+      },
+      {
+        "tokenizer": "phi-3",
+        "format": "xml",
+        "dataset": "npm-packages",
+        "mean": 34464,
+        "std": 1103,
+        "ci95Low": 34069,
+        "ci95High": 34858,
+        "runs": 30
+      }
+    ]
+  },
+  {
+    "dataset": "countries",
+    "results": [
+      {
+        "tokenizer": "gpt-o200k",
+        "format": "json-pretty",
+        "dataset": "countries",
+        "tokenCount": 42838
+      },
+      {
+        "tokenizer": "claude-api",
+        "format": "json-pretty",
+        "dataset": "countries",
+        "tokenCount": 51418
+      },
+      {
+        "tokenizer": "llama-3.1",
+        "format": "json-pretty",
+        "dataset": "countries",
+        "tokenCount": 44055
+      },
+      {
+        "tokenizer": "mistral-7b",
+        "format": "json-pretty",
+        "dataset": "countries",
+        "tokenCount": 54592
+      },
+      {
+        "tokenizer": "qwen-2.5",
+        "format": "json-pretty",
+        "dataset": "countries",
+        "tokenCount": 44339
+      },
+      {
+        "tokenizer": "gemma-2",
+        "format": "json-pretty",
+        "dataset": "countries",
+        "tokenCount": 48655
+      },
+      {
+        "tokenizer": "phi-3",
+        "format": "json-pretty",
+        "dataset": "countries",
+        "tokenCount": 54061
+      },
+      {
+        "tokenizer": "gpt-o200k",
+        "format": "json-compact",
+        "dataset": "countries",
+        "tokenCount": 30738
+      },
+      {
+        "tokenizer": "claude-api",
+        "format": "json-compact",
+        "dataset": "countries",
+        "tokenCount": 36084
+      },
+      {
+        "tokenizer": "llama-3.1",
+        "format": "json-compact",
+        "dataset": "countries",
+        "tokenCount": 31786
+      },
+      {
+        "tokenizer": "mistral-7b",
+        "format": "json-compact",
+        "dataset": "countries",
+        "tokenCount": 39256
+      },
+      {
+        "tokenizer": "qwen-2.5",
+        "format": "json-compact",
+        "dataset": "countries",
+        "tokenCount": 32070
+      },
+      {
+        "tokenizer": "gemma-2",
+        "format": "json-compact",
+        "dataset": "countries",
+        "tokenCount": 31666
+      },
+      {
+        "tokenizer": "phi-3",
+        "format": "json-compact",
+        "dataset": "countries",
+        "tokenCount": 37564
+      },
+      {
+        "tokenizer": "gpt-o200k",
+        "format": "toon",
+        "dataset": "countries",
+        "tokenCount": 33302
+      },
+      {
+        "tokenizer": "claude-api",
+        "format": "toon",
+        "dataset": "countries",
+        "tokenCount": 39627
+      },
+      {
+        "tokenizer": "llama-3.1",
+        "format": "toon",
+        "dataset": "countries",
+        "tokenCount": 34657
+      },
+      {
+        "tokenizer": "mistral-7b",
+        "format": "toon",
+        "dataset": "countries",
+        "tokenCount": 41932
+      },
+      {
+        "tokenizer": "qwen-2.5",
+        "format": "toon",
+        "dataset": "countries",
+        "tokenCount": 35029
+      },
+      {
+        "tokenizer": "gemma-2",
+        "format": "toon",
+        "dataset": "countries",
+        "tokenCount": 36564
+      },
+      {
+        "tokenizer": "phi-3",
+        "format": "toon",
+        "dataset": "countries",
+        "tokenCount": 41045
+      },
+      {
+        "tokenizer": "gpt-o200k",
+        "format": "yaml",
+        "dataset": "countries",
+        "tokenCount": 33786
+      },
+      {
+        "tokenizer": "claude-api",
+        "format": "yaml",
+        "dataset": "countries",
+        "tokenCount": 39669
+      },
+      {
+        "tokenizer": "llama-3.1",
+        "format": "yaml",
+        "dataset": "countries",
+        "tokenCount": 35143
+      },
+      {
+        "tokenizer": "mistral-7b",
+        "format": "yaml",
+        "dataset": "countries",
+        "tokenCount": 41969
+      },
+      {
+        "tokenizer": "qwen-2.5",
+        "format": "yaml",
+        "dataset": "countries",
+        "tokenCount": 35513
+      },
+      {
+        "tokenizer": "gemma-2",
+        "format": "yaml",
+        "dataset": "countries",
+        "tokenCount": 36660
+      },
+      {
+        "tokenizer": "phi-3",
+        "format": "yaml",
+        "dataset": "countries",
+        "tokenCount": 41081
+      },
+      {
+        "tokenizer": "gpt-o200k",
+        "format": "xml",
+        "dataset": "countries",
+        "tokenCount": 46586
+      },
+      {
+        "tokenizer": "claude-api",
+        "format": "xml",
+        "dataset": "countries",
+        "tokenCount": 55928
+      },
+      {
+        "tokenizer": "llama-3.1",
+        "format": "xml",
+        "dataset": "countries",
+        "tokenCount": 47642
+      },
+      {
+        "tokenizer": "mistral-7b",
+        "format": "xml",
+        "dataset": "countries",
+        "tokenCount": 60014
+      },
+      {
+        "tokenizer": "qwen-2.5",
+        "format": "xml",
+        "dataset": "countries",
+        "tokenCount": 47931
+      },
+      {
+        "tokenizer": "gemma-2",
+        "format": "xml",
+        "dataset": "countries",
+        "tokenCount": 52779
+      },
+      {
+        "tokenizer": "phi-3",
+        "format": "xml",
+        "dataset": "countries",
+        "tokenCount": 59467
+      }
+    ],
+    "bootstrap": [
+      {
+        "tokenizer": "gpt-o200k",
+        "format": "json-pretty",
+        "dataset": "countries",
+        "mean": 21525,
+        "std": 472,
+        "ci95Low": 21356,
+        "ci95High": 21694,
+        "runs": 30
+      },
+      {
+        "tokenizer": "claude-api",
+        "format": "json-pretty",
+        "dataset": "countries",
+        "mean": 25699,
+        "std": 621,
+        "ci95Low": 25477,
+        "ci95High": 25922,
+        "runs": 30
+      },
+      {
+        "tokenizer": "llama-3.1",
+        "format": "json-pretty",
+        "dataset": "countries",
+        "mean": 22032,
+        "std": 559,
+        "ci95Low": 21832,
+        "ci95High": 22232,
+        "runs": 30
+      },
+      {
+        "tokenizer": "mistral-7b",
+        "format": "json-pretty",
+        "dataset": "countries",
+        "mean": 27301,
+        "std": 591,
+        "ci95Low": 27090,
+        "ci95High": 27513,
+        "runs": 30
+      },
+      {
+        "tokenizer": "qwen-2.5",
+        "format": "json-pretty",
+        "dataset": "countries",
+        "mean": 21992,
+        "std": 696,
+        "ci95Low": 21743,
+        "ci95High": 22241,
+        "runs": 30
+      },
+      {
+        "tokenizer": "gemma-2",
+        "format": "json-pretty",
+        "dataset": "countries",
+        "mean": 24262,
+        "std": 616,
+        "ci95Low": 24041,
+        "ci95High": 24482,
+        "runs": 30
+      },
+      {
+        "tokenizer": "phi-3",
+        "format": "json-pretty",
+        "dataset": "countries",
+        "mean": 27058,
+        "std": 600,
+        "ci95Low": 26844,
+        "ci95High": 27273,
+        "runs": 30
+      },
+      {
+        "tokenizer": "gpt-o200k",
+        "format": "json-compact",
+        "dataset": "countries",
+        "mean": 15262,
+        "std": 434,
+        "ci95Low": 15107,
+        "ci95High": 15417,
+        "runs": 30
+      },
+      {
+        "tokenizer": "claude-api",
+        "format": "json-compact",
+        "dataset": "countries",
+        "mean": 18081,
+        "std": 522,
+        "ci95Low": 17894,
+        "ci95High": 18267,
+        "runs": 30
+      },
+      {
+        "tokenizer": "llama-3.1",
+        "format": "json-compact",
+        "dataset": "countries",
+        "mean": 15973,
+        "std": 417,
+        "ci95Low": 15824,
+        "ci95High": 16123,
+        "runs": 30
+      },
+      {
+        "tokenizer": "mistral-7b",
+        "format": "json-compact",
+        "dataset": "countries",
+        "mean": 19690,
+        "std": 414,
+        "ci95Low": 19542,
+        "ci95High": 19838,
+        "runs": 30
+      },
+      {
+        "tokenizer": "qwen-2.5",
+        "format": "json-compact",
+        "dataset": "countries",
+        "mean": 16011,
+        "std": 464,
+        "ci95Low": 15845,
+        "ci95High": 16177,
+        "runs": 30
+      },
+      {
+        "tokenizer": "gemma-2",
+        "format": "json-compact",
+        "dataset": "countries",
+        "mean": 15871,
+        "std": 429,
+        "ci95Low": 15718,
+        "ci95High": 16025,
+        "runs": 30
+      },
+      {
+        "tokenizer": "phi-3",
+        "format": "json-compact",
+        "dataset": "countries",
+        "mean": 18714,
+        "std": 587,
+        "ci95Low": 18504,
+        "ci95High": 18925,
+        "runs": 30
+      },
+      {
+        "tokenizer": "gpt-o200k",
+        "format": "toon",
+        "dataset": "countries",
+        "mean": 16604,
+        "std": 442,
+        "ci95Low": 16446,
+        "ci95High": 16762,
+        "runs": 30
+      },
+      {
+        "tokenizer": "claude-api",
+        "format": "toon",
+        "dataset": "countries",
+        "mean": 19767,
+        "std": 531,
+        "ci95Low": 19577,
+        "ci95High": 19957,
+        "runs": 30
+      },
+      {
+        "tokenizer": "llama-3.1",
+        "format": "toon",
+        "dataset": "countries",
+        "mean": 17434,
+        "std": 490,
+        "ci95Low": 17258,
+        "ci95High": 17609,
+        "runs": 30
+      },
+      {
+        "tokenizer": "mistral-7b",
+        "format": "toon",
+        "dataset": "countries",
+        "mean": 20900,
+        "std": 395,
+        "ci95Low": 20759,
+        "ci95High": 21041,
+        "runs": 30
+      },
+      {
+        "tokenizer": "qwen-2.5",
+        "format": "toon",
+        "dataset": "countries",
+        "mean": 17514,
+        "std": 439,
+        "ci95Low": 17357,
+        "ci95High": 17671,
+        "runs": 30
+      },
+      {
+        "tokenizer": "gemma-2",
+        "format": "toon",
+        "dataset": "countries",
+        "mean": 18286,
+        "std": 386,
+        "ci95Low": 18148,
+        "ci95High": 18424,
+        "runs": 30
+      },
+      {
+        "tokenizer": "phi-3",
+        "format": "toon",
+        "dataset": "countries",
+        "mean": 20698,
+        "std": 688,
+        "ci95Low": 20452,
+        "ci95High": 20944,
+        "runs": 30
+      },
+      {
+        "tokenizer": "gpt-o200k",
+        "format": "yaml",
+        "dataset": "countries",
+        "mean": 13565,
+        "std": 495,
+        "ci95Low": 13388,
+        "ci95High": 13742,
+        "runs": 30
+      },
+      {
+        "tokenizer": "claude-api",
+        "format": "yaml",
+        "dataset": "countries",
+        "mean": 16032,
+        "std": 630,
+        "ci95Low": 15806,
+        "ci95High": 16257,
+        "runs": 30
+      },
+      {
+        "tokenizer": "llama-3.1",
+        "format": "yaml",
+        "dataset": "countries",
+        "mean": 14125,
+        "std": 750,
+        "ci95Low": 13856,
+        "ci95High": 14393,
+        "runs": 30
+      },
+      {
+        "tokenizer": "mistral-7b",
+        "format": "yaml",
+        "dataset": "countries",
+        "mean": 16709,
+        "std": 816,
+        "ci95Low": 16417,
+        "ci95High": 17001,
+        "runs": 30
+      },
+      {
+        "tokenizer": "qwen-2.5",
+        "format": "yaml",
+        "dataset": "countries",
+        "mean": 14235,
+        "std": 660,
+        "ci95Low": 13999,
+        "ci95High": 14471,
+        "runs": 30
+      },
+      {
+        "tokenizer": "gemma-2",
+        "format": "yaml",
+        "dataset": "countries",
+        "mean": 14765,
+        "std": 808,
+        "ci95Low": 14476,
+        "ci95High": 15054,
+        "runs": 30
+      },
+      {
+        "tokenizer": "phi-3",
+        "format": "yaml",
+        "dataset": "countries",
+        "mean": 16488,
+        "std": 823,
+        "ci95Low": 16193,
+        "ci95High": 16782,
+        "runs": 30
+      },
+      {
+        "tokenizer": "gpt-o200k",
+        "format": "xml",
+        "dataset": "countries",
+        "mean": 23125,
+        "std": 526,
+        "ci95Low": 22937,
+        "ci95High": 23313,
+        "runs": 30
+      },
+      {
+        "tokenizer": "claude-api",
+        "format": "xml",
+        "dataset": "countries",
+        "mean": 28027,
+        "std": 833,
+        "ci95Low": 27729,
+        "ci95High": 28325,
+        "runs": 30
+      },
+      {
+        "tokenizer": "llama-3.1",
+        "format": "xml",
+        "dataset": "countries",
+        "mean": 23828,
+        "std": 511,
+        "ci95Low": 23645,
+        "ci95High": 24011,
+        "runs": 30
+      },
+      {
+        "tokenizer": "mistral-7b",
+        "format": "xml",
+        "dataset": "countries",
+        "mean": 30087,
+        "std": 730,
+        "ci95Low": 29826,
+        "ci95High": 30348,
+        "runs": 30
+      },
+      {
+        "tokenizer": "qwen-2.5",
+        "format": "xml",
+        "dataset": "countries",
+        "mean": 23643,
+        "std": 561,
+        "ci95Low": 23442,
+        "ci95High": 23844,
+        "runs": 30
+      },
+      {
+        "tokenizer": "gemma-2",
+        "format": "xml",
+        "dataset": "countries",
+        "mean": 26362,
+        "std": 571,
+        "ci95Low": 26157,
+        "ci95High": 26566,
+        "runs": 30
+      },
+      {
+        "tokenizer": "phi-3",
+        "format": "xml",
+        "dataset": "countries",
+        "mean": 29674,
+        "std": 793,
+        "ci95Low": 29390,
+        "ci95High": 29958,
+        "runs": 30
+      }
+    ]
+  }
+]
